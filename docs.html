@@ -1,0 +1,20 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Документация — FluxShell</title><link rel="stylesheet" href="style.css"><meta name="description" content="Официальная документация FluxShell: установка, команды, пакеты, SSH и SFTP."><meta name="theme-color" content="#090f14"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="canonical" href="https://fluxshell.github.io/docs.html"><link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/docs.html"><link rel="alternate" hreflang="en" href="https://fluxshell.github.io/docs-en.html"><link rel="alternate" hreflang="x-default" href="https://fluxshell.github.io/docs-en.html"><meta property="og:type" content="website"><meta property="og:site_name" content="FluxShell"><meta property="og:title" content="Документация — FluxShell"><meta property="og:description" content="Официальная документация FluxShell: установка, команды, пакеты, SSH и SFTP."><meta property="og:url" content="https://fluxshell.github.io/docs.html"></head><body><header><nav class="wrap"><a class="brand" href="index.html">FluxShell</a><div class="navlinks"><a href="changelog.html">История обновлений</a><a href="packages.html">Каталог пакетов</a><a href="download.html">Скачать</a><a href="docs-en.html">EN</a></div></nav></header><main class="wrap docs"><p class="eyebrow">FLUXSHELL GUIDE</p><h1>Документация</h1><div class="docs-layout"><aside><a href="#guide-1">Установка</a>
+<a href="#guide-2">Первый запуск</a>
+<a href="#guide-3">Пакеты</a>
+<a href="#guide-4">SSH</a>
+<a href="#guide-5">SFTP</a>
+<a href="#guide-6">SSH-ключи</a>
+<a href="#guide-7">Диагностика</a>
+<a href="#guide-8">Экспериментальные возможности</a></aside><div><article class="guide" id="guide-1"><h2>Установка</h2><p>Скачайте подходящий APK из центра скачивания. Откройте файл, подтвердите установку и запустите FluxShell.</p></article>
+<article class="guide" id="guide-2"><h2>Первый запуск</h2><p>Дождитесь подготовки терминального окружения. Проверьте рабочую директорию и доступные команды.</p><pre><code>pwd
+ls
+whoami</code></pre></article>
+<article class="guide" id="guide-3"><h2>Пакеты</h2><p>Обновите индекс репозитория и найдите необходимый пакет перед установкой.</p><pre><code>pkg update
+pkg search git
+pkg install git</code></pre></article>
+<article class="guide" id="guide-4"><h2>SSH</h2><p>Подключитесь к своему серверу. Проверьте отпечаток ключа сервера перед подтверждением первого подключения.</p><pre><code>ssh user@example.com</code></pre></article>
+<article class="guide" id="guide-5"><h2>SFTP</h2><p>Для передачи файлов используйте SFTP. Замените пример адресом своего сервера.</p><pre><code>sftp user@example.com</code></pre></article>
+<article class="guide" id="guide-6"><h2>SSH-ключи</h2><p>Создайте ключ при необходимости и защитите его парольной фразой. Не передавайте никому закрытый ключ.</p><pre><code>ssh-keygen -t ed25519</code></pre></article>
+<article class="guide" id="guide-7"><h2>Диагностика</h2><p>Проверьте свободное место, доступность сети и сообщения об ошибках. Не удаляйте данные приложения без резервной копии.</p><pre><code>df -h
+pkg list-installed</code></pre></article>
+<article class="guide" id="guide-8"><h2>Экспериментальные возможности</h2><p>ProxyJump, SSH Agent, уведомления и графический менеджер пакетов входят в разрабатываемую Alpha 3.5. Доступность функций зависит от установленной версии.</p></article></div></div></main></body></html>

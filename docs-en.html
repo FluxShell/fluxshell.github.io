@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Documentation — FluxShell</title><link rel="stylesheet" href="style.css"><meta name="description" content="Official FluxShell documentation: installation, commands, packages, SSH and SFTP."><meta name="theme-color" content="#090f14"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="canonical" href="https://fluxshell.github.io/docs-en.html"><link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/docs.html"><link rel="alternate" hreflang="en" href="https://fluxshell.github.io/docs-en.html"><link rel="alternate" hreflang="x-default" href="https://fluxshell.github.io/docs-en.html"><meta property="og:type" content="website"><meta property="og:site_name" content="FluxShell"><meta property="og:title" content="Documentation — FluxShell"><meta property="og:description" content="Official FluxShell documentation: installation, commands, packages, SSH and SFTP."><meta property="og:url" content="https://fluxshell.github.io/docs-en.html"></head><body><header><nav class="wrap"><a class="brand" href="en.html">FluxShell</a><div class="navlinks"><a href="changelog-en.html">Release history</a><a href="packages-en.html">Package catalog</a><a href="download-en.html">Download</a><a href="docs.html">RU</a></div></nav></header><main class="wrap docs"><p class="eyebrow">FLUXSHELL GUIDE</p><h1>Documentation</h1><div class="docs-layout"><aside><a href="#guide-1">Installation</a>
+<a href="#guide-2">First launch</a>
+<a href="#guide-3">Packages</a>
+<a href="#guide-4">SSH</a>
+<a href="#guide-5">SFTP</a>
+<a href="#guide-6">SSH keys</a>
+<a href="#guide-7">Troubleshooting</a>
+<a href="#guide-8">Experimental features</a></aside><div><article class="guide" id="guide-1"><h2>Installation</h2><p>Download the appropriate APK from the download center. Open it, confirm installation and launch FluxShell.</p></article>
+<article class="guide" id="guide-2"><h2>First launch</h2><p>Allow the terminal environment to initialize. Check your working directory and available commands.</p><pre><code>pwd
+ls
+whoami</code></pre></article>
+<article class="guide" id="guide-3"><h2>Packages</h2><p>Refresh the repository index and search for the required package before installation.</p><pre><code>pkg update
+pkg search git
+pkg install git</code></pre></article>
+<article class="guide" id="guide-4"><h2>SSH</h2><p>Connect to your server. Verify its host key fingerprint before accepting the first connection.</p><pre><code>ssh user@example.com</code></pre></article>
+<article class="guide" id="guide-5"><h2>SFTP</h2><p>Use SFTP to transfer files. Replace the example hostname with your server address.</p><pre><code>sftp user@example.com</code></pre></article>
+<article class="guide" id="guide-6"><h2>SSH keys</h2><p>Generate a key if necessary and protect it with a passphrase. Never share your private key.</p><pre><code>ssh-keygen -t ed25519</code></pre></article>
+<article class="guide" id="guide-7"><h2>Troubleshooting</h2><p>Check available storage, connectivity and error messages. Do not clear application data without a backup.</p><pre><code>df -h
+pkg list-installed</code></pre></article>
+<article class="guide" id="guide-8"><h2>Experimental features</h2><p>ProxyJump, SSH Agent, notifications and the graphical package manager are part of Alpha 3.5 development. Feature availability depends on your installed version.</p></article></div></div></main></body></html>
