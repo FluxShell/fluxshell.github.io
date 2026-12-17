@@ -23,6 +23,8 @@ jobs:
           persist-credentials: false
       - uses: actions/configure-pages@v5
       - name: Refresh and build website
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: bash build-site.sh
       - uses: actions/upload-pages-artifact@v4
         with:

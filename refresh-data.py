@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import argparse,json,re,html,urllib.request,urllib.parse
 root=Path(__file__).resolve().parent
@@ -5,6 +6,9 @@ h=html.escape
 base="https://github.com/FluxShell/fluxshell-releases"
 def api(path):
     req=urllib.request.Request("https://api.github.com/"+path,headers={"User-Agent":"FluxShell-Website","Accept":"application/vnd.github+json"})
+    token=os.environ.get("GITHUB_TOKEN")
+    if token:
+        req.add_unredirected_header("Authorization","Bearer "+token)
     with urllib.request.urlopen(req,timeout=40) as response:
         return json.load(response)
 parser=argparse.ArgumentParser()
