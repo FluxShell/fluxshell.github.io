@@ -1,1 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://fluxshell.github.io/</loc></url><url><loc>https://fluxshell.github.io/en.html</loc></url><url><loc>https://fluxshell.github.io/download.html</loc></url><url><loc>https://fluxshell.github.io/download-en.html</loc></url><url><loc>https://fluxshell.github.io/docs.html</loc></url><url><loc>https://fluxshell.github.io/docs-en.html</loc></url><url><loc>https://fluxshell.github.io/packages.html</loc></url><url><loc>https://fluxshell.github.io/packages-en.html</loc></url><url><loc>https://fluxshell.github.io/changelog.html</loc></url><url><loc>https://fluxshell.github.io/changelog-en.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://fluxshell.github.io/android-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/android.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/changelog-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/changelog.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/desktop-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/desktop.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/docs-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/docs.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/download-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/download.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/en.html</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fluxshell.github.io/faq-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/faq.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/index.html</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://fluxshell.github.io/relay-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/relay.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/security-en.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/security.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://fluxshell.github.io/packages.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fluxshell.github.io/packages-en.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fluxshell.github.io/privacy.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://fluxshell.github.io/privacy-en.html</loc><changefreq>monthly</changefreq><priority>0.4</priority></url>
+</urlset>

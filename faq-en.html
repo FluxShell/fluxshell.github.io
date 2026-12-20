@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — FluxShell</title>
+<meta name="description" content="FluxShell FAQ">
+<link rel="canonical" href="https://fluxshell.github.io/faq-en.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/faq-en.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/faq.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="FAQ — FluxShell">
+<meta property="og:description" content="FluxShell FAQ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/faq-en.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="en.html">Home</a><a href="android-en.html">Android</a><a href="desktop-en.html">Desktop</a><a href="relay-en.html">Relay</a><a href="download-en.html">Download</a><a href="docs-en.html">Install &amp; setup</a><a href="changelog-en.html">Changelog</a><a href="faq-en.html" class="active">FAQ</a><a href="security-en.html">Security</a>
+<a class="lang-switch" href="faq.html" lang="ru">RU</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FAQ</p><h1>Frequently asked <em>questions</em></h1><p class="lead">Short answers about versions, updates, Relay, security and verification status.</p>
+
+
+</div></section><section class="section "><div class="wrap"><details class="faq-item"><summary>What is FluxShell?</summary><p>FluxShell is a terminal, SSH/SFTP client, developer workspace and remote control tool for Android and Windows based on Termux (GPL-3.0-only), with no ads, mandatory registration or paid subscriptions.</p></details><details class="faq-item"><summary>What are the current versions?</summary><p>Android 0.1.0-alpha.4.5.4 (versionCode 29), FluxShell Desktop 0.1.0-alpha.8.4 (Windows x64; previous 8.3 is also available), FluxShell Relay 1.0.0. All builds are pre-release Alpha.</p></details><details class="faq-item"><summary>Is registration required?</summary><p>No for the local terminal, LAN sync and LAN Remote. A Relay account is only needed for internet modes (Cloud or a self-hosted Relay).</p></details><details class="faq-item"><summary>How do Android auto-updates work?</summary><p>The built-in FluxUpdater reads the HTTPS manifest app-update.json (schema 1, backward compatible), verifies SHA-256, version, package and APK signing certificate, and offers installation only after confirmation. Alpha and Stable channels are separated; Stable has no release yet. F-Droid builds disable self-update.</p></details><details class="faq-item"><summary>How do Windows auto-updates work?</summary><p>In FluxShell Desktop 0.1.0-alpha.8.4+ open Settings → Updates and select Alpha or Stable. The manifest is fetched only over HTTPS from the official origin without redirects; the installer is downloaded only by button click, stored in %LOCALAPPDATA%\FluxShell\updates and verified by SHA-256. There is no automatic installation.</p></details><details class="faq-item"><summary>The Windows installer is unsigned — is that safe?</summary><p>Alpha installers have no Authenticode signature. Always compare the file SHA-256 with SHA256SUMS.txt and the release page. Starting with 8.4 the app verifies the downloaded update SHA-256 and reports signature presence. No independent audit has been performed.</p></details><details class="faq-item"><summary>Can I use my own Relay on a non-standard HTTPS port?</summary><p>Yes. Choose Self-hosted (or AUTO) in clients and enter the full URL, e.g. https://relay.example.com:24443. Android 0.1.0-alpha.4.5.4 and Desktop 0.1.0-alpha.8.4 preserve the URL and port; old Relay sessions are reset when the URL changes.</p></details><details class="faq-item"><summary>Why relay_not_configured / https_required?</summary><p>relay_not_configured means Self-hosted/AUTO mode is not selected or the HTTPS Relay URL is missing. https_required remains for external non-HTTPS URLs. Android 4.5.4 fixed sign-in using an unsaved empty URL.</p></details><details class="faq-item"><summary>Is a live Android session via Relay confirmed?</summary><p>Not yet: no physical Android device is available in the development environment. Verified are unit tests, protocol-level public HTTPS/WSS (login, device registration, WSS auth → hello), LAN Remote integration and the APK build. Treat it as experimental until tested on a device.</p></details><details class="faq-item"><summary>Are Sync 2.0 and Remote secure?</summary><p>Sync 2.0 and Remote use E2EE v2 (ECDSA P-256, ECDH + HKDF-SHA256, AES-256-GCM); device keys are protected by DPAPI/Android Keystore, pairing requires SAS confirmation and every Remote session requires confirmation on the PC. Relay sees only opaque envelopes and metadata. See the Security section.</p></details><details class="faq-item"><summary>Where are sources, docs and issue tracking?</summary><p>Sources: github.com/FluxShell/fluxshell-app. Documentation: the docs folder and the Install &amp; setup section. Bugs and ideas: GitHub Issues. Releases: github.com/FluxShell/fluxshell-releases/releases.</p></details></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — terminal, SSH/SFTP and remote control for Android and Windows.</p><p class="note">Alpha · pre-release</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs-en.html">Docs</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Releases</a><a href="https://github.com/FluxShell/fluxshell-repository">APT repository</a><a href="packages-en.html">Package catalog</a><a href="privacy-en.html">Privacy</a>
+</div></div></footer>
+</body></html>

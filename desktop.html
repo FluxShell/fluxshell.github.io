@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluxShell Desktop для Windows — FluxShell</title>
+<meta name="description" content="Windows desktop terminal, SSH/SFTP, Sync 2.0, Remote and safe updates">
+<link rel="canonical" href="https://fluxshell.github.io/desktop.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/desktop.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/desktop-en.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="FluxShell Desktop для Windows — FluxShell">
+<meta property="og:description" content="Windows desktop terminal, SSH/SFTP, Sync 2.0, Remote and safe updates">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/desktop.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Главная</a><a href="android.html">Android</a><a href="desktop.html" class="active">Desktop</a><a href="relay.html">Relay</a><a href="download.html">Скачать</a><a href="docs.html">Установка</a><a href="changelog.html">Обновления</a><a href="faq.html">FAQ</a><a href="security.html">Безопасность</a>
+<a class="lang-switch" href="desktop-en.html" lang="en">EN</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FLUXSHELL DESKTOP</p><h1>FluxShell Desktop для <em>Windows</em></h1><p class="lead">Нативное WPF-приложение (.NET 10, x64): терминал ConPTY, SSH/SFTP, Flux AI, Sync 2.0 E2EE, FluxShell Remote (хост и клиент), встроенное руководство и безопасная проверка обновлений.</p>
+<div class="badges"><span class="badge badge-alpha">Alpha · 0.1.0-alpha.8.4</span><span class="badge badge-neutral">Windows 10/11 x64</span><span class="badge badge-ok">Self-contained</span></div>
+<div class="btn-row"><a class="btn btn-primary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/FluxShell-0.1.0-alpha.8.4-Setup-x64.exe">Скачать Setup.exe 0.1.0-alpha.8.4</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.4">Релиз на GitHub</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/SHA256SUMS.txt">SHA256SUMS</a></div>
+</div></section><section class="section "><div class="wrap"><div class="grid grid-2">
+<article class="card"><div class="card-icon">&gt;_</div><h3>Терминал ConPTY</h3><p>PowerShell, CMD и WSL, вкладки, поиск, настройка шрифта и оболочки по умолчанию, UTF-8.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>SSH, SFTP, ProxyJump, tmux</h3><p>SSH-центр, ключи и агент, проверка ключа сервера, SFTP с очередью передач, редактор, мониторинг серверов.</p></article>
+<article class="card"><div class="card-icon">✦</div><h3>Flux AI</h3><p>Codex (локально или по SSH), OpenCode (ACP) и OpenAI-совместимый API. Пользователь указывает собственный ключ; ключ хранится в DPAPI и не синхронизируется.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>Sync 2.0 · E2EE и Relay</h3><p>Двусторонняя синхронизация, конфликты и история, LAN/Cloud/Self-hosted/AUTO; Self-hosted Relay с нестандартным HTTPS-портом.</p></article>
+<article class="card"><div class="card-icon">▣</div><h3>FluxShell Remote</h3><p>Хост и клиент: рабочий стол, мышь/клавиатура, терминал, файлы, буфер обмена, мониторинг, процессы, питание; подтверждение каждого сеанса на ПК; диагностика без секретов.</p></article>
+<article class="card"><div class="card-icon">↻</div><div class="card-badge"><span class="badge badge-ok">Новое</span></div><h3>Обновления 0.1.0-alpha.8.4+</h3><p>«Настройки → Обновления»: каналы Alpha/Stable, проверка HTTPS-манифеста, уведомление при запуске, скачивание и проверка SHA-256 только по действию пользователя, без автоустановки.</p></article>
+</div></div></section><section class="section section-alt"><div class="wrap"><p class="eyebrow">УСТАНОВКА</p><h2>Установка и обновление</h2>
+<div class="grid grid-2"><div class="panel"><h3>Требования</h3><p>Windows 10/11 x64. Установщик self-contained — .NET 10 отдельно не требуется. Установка поверх предыдущих версий сохраняет пользовательские данные.</p></div>
+<div class="panel"><h3>Проверка перед запуском</h3><p>Установщик Alpha не имеет Authenticode-подписи. Сверьте SHA-256 с <code>SHA256SUMS.txt</code> и страницей релиза.</p><p class="hash"><code>1e622bdda848d18223dba3c41444b12b8616354e939bf9f101d4bb4ecc8f253d</code></p><div class="btn-row"><a class="btn btn-primary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/FluxShell-0.1.0-alpha.8.4-Setup-x64.exe">Скачать Setup.exe</a><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/SHA256SUMS.txt">SHA256SUMS</a></div></div>
+<div class="panel"><h3>Автообновление</h3><p>В 0.1.0-alpha.8.4+: «Настройки → Обновления». Манифест загружается только по HTTPS с официального адреса, проверяются поля, официальный URL, размер и SHA-256. Установщик сохраняется в <code>%LOCALAPPDATA%\FluxShell\updates</code>; запуск — только по отдельной кнопке. Канал Stable пока пуст.</p></div>
+<div class="panel"><h3>Предыдущая версия</h3><p>0.1.0-alpha.8.3 (без встроенной проверки обновлений) сохранена в релизах.</p><div class="btn-row"><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.3">Релиз 8.3</a><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.3/FluxShell-0.1.0-alpha.8.3-Setup-x64.exe">Setup.exe 8.3</a></div></div></div>
+<h3 class="subhead">Реальные экраны интерфейса</h3><div class="shots">
+<figure><img src="screenshots/desktop-sync-server-ru-1320x820.png" alt="FluxShell Desktop — Sync 2.0" loading="lazy"><figcaption>Sync 2.0 · E2EE</figcaption></figure>
+<figure><img src="screenshots/desktop-remote-ru-1320x820.png" alt="FluxShell Desktop — Remote" loading="lazy"><figcaption>FluxShell Remote</figcaption></figure>
+<figure><img src="screenshots/desktop-devices-pairing-ru-1320x820.png" alt="FluxShell Desktop — Devices" loading="lazy"><figcaption>Устройства / Devices</figcaption></figure>
+<figure><img src="screenshots/desktop-help-guide-ru-1320x820.png" alt="FluxShell Desktop — Help" loading="lazy"><figcaption>Помощь / Help</figcaption></figure>
+</div><p class="note">RU interface shown; real screenshots from an isolated test profile, no personal data. Pairing codes/QR belong to a temporary test key.</p></div></section><section class="section "><div class="wrap"><div class="notice notice-warn"><h3>Известные ограничения Desktop</h3><ul>
+<li>Alpha-качество; независимый аудит и воспроизводимость установщика не проверялись.</li>
+<li>Живой сеанс Android через Relay не подтверждён; физическое Android-устройство отсутствует.</li>
+<li>Живая загрузка обновления через UI не проверялась в интерактивном сеансе: проверены разбор манифеста, версии, правила URL/SHA-256 и сборка (178 PASS / 0 FAIL).</li></ul></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — терминал, SSH/SFTP и удалённое управление для Android и Windows.</p><p class="note">Alpha · предварительная версия</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs.html">Документация</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Релизы</a><a href="https://github.com/FluxShell/fluxshell-repository">APT-репозиторий</a><a href="packages.html">Каталог пакетов</a><a href="privacy.html">Конфиденциальность</a>
+</div></div></footer>
+</body></html>

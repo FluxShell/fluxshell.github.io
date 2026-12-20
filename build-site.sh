@@ -2,8 +2,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 test ! -e _site
-python3 refresh-data.py "$@"
+python3 generate_site.py
 mkdir _site
-cp -- index.html en.html download.html download-en.html docs.html docs-en.html packages.html packages-en.html changelog.html changelog-en.html packages.js style.css favicon.svg sitemap.xml robots.txt privacy.html privacy-en.html .nojekyll _site/
-test "$(find _site -maxdepth 1 -type f | wc -l)" -eq 18
-echo "STATIC ARTIFACT: PASS"
+cp -- *.html site.css style.css favicon.svg sitemap.xml robots.txt .nojekyll packages.js _site/
+cp -r -- screenshots _site/
+test -f _site/index.html && test -f _site/en.html && test -f _site/download.html && test -f _site/desktop-en.html
+test -f _site/screenshots/desktop-remote-ru-1320x820.png
+echo "STATIC ARTIFACT: PASS ($(find _site -type f | wc -l) files)"

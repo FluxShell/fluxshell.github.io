@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluxShell Relay 1.0.0 — self-hosted — FluxShell</title>
+<meta name="description" content="Self-hosted Relay: accounts, TOTP MFA, E2EE opaque mailbox, deployment guide">
+<link rel="canonical" href="https://fluxshell.github.io/relay.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/relay.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/relay-en.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="FluxShell Relay 1.0.0 — self-hosted — FluxShell">
+<meta property="og:description" content="Self-hosted Relay: accounts, TOTP MFA, E2EE opaque mailbox, deployment guide">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/relay.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Главная</a><a href="android.html">Android</a><a href="desktop.html">Desktop</a><a href="relay.html" class="active">Relay</a><a href="download.html">Скачать</a><a href="docs.html">Установка</a><a href="changelog.html">Обновления</a><a href="faq.html">FAQ</a><a href="security.html">Безопасность</a>
+<a class="lang-switch" href="relay-en.html" lang="en">EN</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FLUXSHELL RELAY · SELF-HOSTED</p><h1>Собственный <em>Relay</em> для Sync 2.0 и Remote</h1><p class="lead">FluxShell Relay 1.0.0 — самостоятельный сервер на Node.js 24 и SQLite без npm-зависимостей: аккаунты, TOTP MFA, закрытая регистрация, лимиты, WebSocket-канал устройств и непрозрачная очередь E2EE-конвертов.</p>
+<div class="badges"><span class="badge badge-alpha">Alpha · 1.0.0</span><span class="badge badge-neutral">GPL-3.0-only</span><span class="badge badge-ok">E2EE opaque mailbox</span></div>
+<div class="btn-row"><a class="btn btn-primary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.0/FluxShell-Relay-1.0.0-src.tar.gz">Скачать архив исходников 1.0.0</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/relay-v1.0.0">Релиз на GitHub</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.0/SHA256SUMS.txt">SHA256SUMS</a></div>
+</div></section><section class="section section-alt"><div class="wrap"><div class="grid grid-3">
+<article class="card"><div class="card-icon">⛨</div><h3>Аккаунты и доступ</h3><p>Пароли scrypt, TOTP MFA, режимы open/invite/closed (по умолчанию closed), приглашения, защита от перебора, отзыв устройств и принудительное отключение.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>Маршрутизация устройств</h3><p>WebSocket-канал устройств (исходящие соединения, работает за NAT/CGNAT), непрозрачная очередь сообщений с TTL и подтверждением. Relay не имеет ключей расшифровки.</p></article>
+<article class="card"><div class="card-icon">↻</div><h3>Лимиты и эксплуатация</h3><p>Лимиты устройств, соединений, трафика, размера и числа сообщений; админ-панель и API, <code>/healthz</code>, резервное копирование <code>VACUUM INTO</code>, Dockerfile/Compose/Caddy, non-root контейнер.</p></article>
+</div></div></section><section class="section "><div class="wrap"><p class="eyebrow">РАЗВЁРТЫВАНИЕ НА VPS</p><h2>Пошаговая инструкция</h2><p class="lead-sm">Пример использует домен <code>relay.example.com</code> — замените его на свой. Конфигурация конкретного сервера, пароли и ключи не публикуются.</p><ol class="steps">
+<li><strong>Подготовьте VPS:</strong> Ubuntu 24.04, Docker Engine и Docker Compose v2, DNS A-запись домена на IP сервера.</li>
+<li><strong>Разместите исходники:</strong> скачайте архив <code>FluxShell-Relay-1.0.0-src.tar.gz</code> и распакуйте в <code>/opt/fluxshell-relay</code>.</li>
+<li><strong>Сгенерируйте конфигурацию:</strong> <code>node scripts/gen-secrets.mjs relay.example.com</code> — создаст <code>.env</code> (chmod 600) со случайным паролем администратора и <code>REGISTRATION_MODE=closed</code>. Секреты не коммитьте и не публикуйте.</li>
+<li><strong>Запустите:</strong> <code>docker compose up -d --build</code>. Сервисы: Relay (только внутренняя сеть) и Caddy с автоматическим HTTPS на портах 80/443 для домена из <code>RELAY_DOMAIN</code>.</li>
+<li><strong>Проверьте:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.0"}</code>. Админ-панель: <code>https://relay.example.com/admin/</code>.</li>
+<li><strong>Смените пароль администратора</strong> после первого входа (API <code>/api/v1/me/password</code>), создайте пользователей или приглашения в админке. Открытая регистрация не включается.</li>
+<li><strong>Reverse proxy / нестандартный порт:</strong> Relay можно публиковать через существующий Nginx на отдельном HTTPS-порту, не занимая 80/443 вторым прокси. Прокси должен передавать <code>X-Forwarded-For</code> равным <code>$remote_addr</code>; <code>TRUST_PROXY=1</code> допустим только за доверенным прокси. Админ-маршруты <code>/admin/</code> и <code>/api/admin/</code> рекомендуется ограничить localhost и открывать через SSH-туннель.</li>
+<li><strong>Бэкапы:</strong> <code>docker compose exec -T relay node scripts/backup.mjs /data /data/backups</code> (<code>VACUUM INTO</code>) по cron, копии — с шифрованием и правами 600. Логи контейнеров ограничены (json-file, ротация); журналы не содержат секретов.</li>
+</ol>
+<div class="notice notice-info"><h3>Проверено и не проверено</h3><p>Проверено: Node-тесты на loopback, кросс-векторы Java↔Node и C#↔Node, публичный HTTPS/WSS на уровне протокола (health, закрытая регистрация, вход, регистрация устройства, WSS auth → hello). <strong>Не проверено:</strong> Docker Compose/Caddy/HTTPS в среде разработки (нет Docker), живой сеанс Android через Relay (нет физического устройства), независимый аудит.</p></div></div></section><section class="section "><div class="wrap"><p class="eyebrow">КЛИЕНТЫ</p><h2>Подключение Android и Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>В «Сервере подключения» выберите режим <strong>Self-hosted</strong> (или AUTO) и укажите полный HTTPS-адрес, при необходимости с портом: <code>https://relay.example.com:24443</code>. Адрес сохраняется перед входом/регистрацией; пустой URL даёт понятную ошибку <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Каналы и совместимость</h3><p>Android 0.1.0-alpha.4.5.4 (versionCode 29) и Desktop 0.1.0-alpha.8.4 поддерживают нестандартный HTTPS-порт. Relay-аккаунт нужен только для интернет-режимов; LAN-синхронизация и LAN Remote работают без Relay.</p></div></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — терминал, SSH/SFTP и удалённое управление для Android и Windows.</p><p class="note">Alpha · предварительная версия</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs.html">Документация</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Релизы</a><a href="https://github.com/FluxShell/fluxshell-repository">APT-репозиторий</a><a href="packages.html">Каталог пакетов</a><a href="privacy.html">Конфиденциальность</a>
+</div></div></footer>
+</body></html>

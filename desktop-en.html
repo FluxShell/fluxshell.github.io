@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluxShell Desktop — FluxShell</title>
+<meta name="description" content="Windows desktop terminal, SSH/SFTP, Sync 2.0, Remote and safe updates">
+<link rel="canonical" href="https://fluxshell.github.io/desktop-en.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/desktop-en.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/desktop.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="FluxShell Desktop — FluxShell">
+<meta property="og:description" content="Windows desktop terminal, SSH/SFTP, Sync 2.0, Remote and safe updates">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/desktop-en.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="en.html">Home</a><a href="android-en.html">Android</a><a href="desktop-en.html" class="active">Desktop</a><a href="relay-en.html">Relay</a><a href="download-en.html">Download</a><a href="docs-en.html">Install &amp; setup</a><a href="changelog-en.html">Changelog</a><a href="faq-en.html">FAQ</a><a href="security-en.html">Security</a>
+<a class="lang-switch" href="desktop.html" lang="ru">RU</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FLUXSHELL DESKTOP</p><h1>FluxShell Desktop for <em>Windows</em></h1><p class="lead">Native WPF app (.NET 10, x64): ConPTY terminal, SSH/SFTP, Flux AI, E2EE Sync 2.0, FluxShell Remote (host and client), built-in guide and safe update checks.</p>
+<div class="badges"><span class="badge badge-alpha">Alpha · 0.1.0-alpha.8.4</span><span class="badge badge-neutral">Windows 10/11 x64</span><span class="badge badge-ok">Self-contained</span></div>
+<div class="btn-row"><a class="btn btn-primary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/FluxShell-0.1.0-alpha.8.4-Setup-x64.exe">Download Setup.exe 0.1.0-alpha.8.4</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.4">GitHub release</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/SHA256SUMS.txt">SHA256SUMS</a></div>
+</div></section><section class="section "><div class="wrap"><div class="grid grid-2">
+<article class="card"><div class="card-icon">&gt;_</div><h3>ConPTY terminal</h3><p>PowerShell, CMD and WSL, tabs, search, font and default shell settings, UTF-8.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>SSH, SFTP, ProxyJump, tmux</h3><p>SSH hub, keys and agent, host-key verification, SFTP transfer queue, editor, server monitoring.</p></article>
+<article class="card"><div class="card-icon">✦</div><h3>Flux AI</h3><p>Codex (local or over SSH), OpenCode (ACP) and OpenAI-compatible API. You provide your own key; it is protected with DPAPI and never synced.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>Sync 2.0 · E2EE & Relay</h3><p>Two-way sync, conflicts and history, LAN/Cloud/Self-hosted/AUTO; Self-hosted Relay with non-standard HTTPS port.</p></article>
+<article class="card"><div class="card-icon">▣</div><h3>FluxShell Remote</h3><p>Host and client: desktop, mouse/keyboard, terminal, files, clipboard, monitoring, processes, power; every session requires confirmation on the PC; no-secrets diagnostics.</p></article>
+<article class="card"><div class="card-icon">↻</div><div class="card-badge"><span class="badge badge-ok">New</span></div><h3>Updates 0.1.0-alpha.8.4+</h3><p>Settings → Updates: Alpha/Stable channels, HTTPS manifest check, startup notification, user-initiated download and SHA-256 verification, no automatic install.</p></article>
+</div></div></section><section class="section section-alt"><div class="wrap"><p class="eyebrow">INSTALLATION</p><h2>Install and update</h2>
+<div class="grid grid-2"><div class="panel"><h3>Requirements</h3><p>Windows 10/11 x64. The installer is self-contained — .NET 10 is not required separately. Installing over previous versions keeps user data.</p></div>
+<div class="panel"><h3>Verify before running</h3><p>The Alpha installer has no Authenticode signature. Compare SHA-256 with <code>SHA256SUMS.txt</code> and the release page.</p><p class="hash"><code>1e622bdda848d18223dba3c41444b12b8616354e939bf9f101d4bb4ecc8f253d</code></p><div class="btn-row"><a class="btn btn-primary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/FluxShell-0.1.0-alpha.8.4-Setup-x64.exe">Download Setup.exe</a><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/SHA256SUMS.txt">SHA256SUMS</a></div></div>
+<div class="panel"><h3>Auto-update</h3><p>In 0.1.0-alpha.8.4+: Settings → Updates. The manifest is fetched only over HTTPS from the official origin; fields, official URL, size and SHA-256 are validated. The installer is stored in <code>%LOCALAPPDATA%\FluxShell\updates</code> and launched only by a separate button. The Stable channel is empty for now.</p></div>
+<div class="panel"><h3>Previous version</h3><p>0.1.0-alpha.8.3 (without built-in update check) is preserved in releases.</p><div class="btn-row"><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.3">Release 8.3</a><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.3/FluxShell-0.1.0-alpha.8.3-Setup-x64.exe">Setup.exe 8.3</a></div></div></div>
+<h3 class="subhead">Real interface screens</h3><div class="shots">
+<figure><img src="screenshots/desktop-sync-server-ru-1320x820.png" alt="FluxShell Desktop — Sync 2.0" loading="lazy"><figcaption>Sync 2.0 · E2EE</figcaption></figure>
+<figure><img src="screenshots/desktop-remote-ru-1320x820.png" alt="FluxShell Desktop — Remote" loading="lazy"><figcaption>FluxShell Remote</figcaption></figure>
+<figure><img src="screenshots/desktop-devices-pairing-ru-1320x820.png" alt="FluxShell Desktop — Devices" loading="lazy"><figcaption>Устройства / Devices</figcaption></figure>
+<figure><img src="screenshots/desktop-help-guide-ru-1320x820.png" alt="FluxShell Desktop — Help" loading="lazy"><figcaption>Помощь / Help</figcaption></figure>
+</div><p class="note">RU interface shown; real screenshots from an isolated test profile, no personal data. Pairing codes/QR belong to a temporary test key.</p></div></section><section class="section "><div class="wrap"><div class="notice notice-warn"><h3>Known Desktop limitations</h3><ul>
+<li>Alpha quality; no independent audit or reproducible installer verification yet.</li>
+<li>A live Android session via Relay is not yet confirmed; no physical Android device is available.</li>
+<li>The live UI update download flow was not exercised interactively: manifest parsing, version ordering, URL/SHA-256 rules and build are verified (178 PASS / 0 FAIL).</li></ul></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — terminal, SSH/SFTP and remote control for Android and Windows.</p><p class="note">Alpha · pre-release</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs-en.html">Docs</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Releases</a><a href="https://github.com/FluxShell/fluxshell-repository">APT repository</a><a href="packages-en.html">Package catalog</a><a href="privacy-en.html">Privacy</a>
+</div></div></footer>
+</body></html>

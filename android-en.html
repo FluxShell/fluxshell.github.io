@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FluxShell for Android — FluxShell</title>
+<meta name="description" content="Android terminal, SSH/SFTP, Sync 2.0 and Remote client">
+<link rel="canonical" href="https://fluxshell.github.io/android-en.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/android-en.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/android.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="FluxShell for Android — FluxShell">
+<meta property="og:description" content="Android terminal, SSH/SFTP, Sync 2.0 and Remote client">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/android-en.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="en.html">Home</a><a href="android-en.html" class="active">Android</a><a href="desktop-en.html">Desktop</a><a href="relay-en.html">Relay</a><a href="download-en.html">Download</a><a href="docs-en.html">Install &amp; setup</a><a href="changelog-en.html">Changelog</a><a href="faq-en.html">FAQ</a><a href="security-en.html">Security</a>
+<a class="lang-switch" href="android.html" lang="ru">RU</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FLUXSHELL ANDROID</p><h1>FluxShell for <em>Android</em></h1><p class="lead">Termux-based terminal, SSH/SFTP, tmux, ProxyJump, Flux AI inside the SSH session, E2EE Sync 2.0, FluxShell Remote client and a built-in guide.</p>
+<div class="badges"><span class="badge badge-alpha">Alpha · versionCode 29</span><span class="badge badge-ok">ARM64 · Signed APK</span><span class="badge badge-ok">F-Droid compatible</span></div>
+<div class="btn-row"><a class="btn btn-primary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/FluxShell-0.1.0-alpha.4.5.4-arm64.apk">Download APK 0.1.0-alpha.4.5.4</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.4">GitHub release</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/SHA256SUMS.txt">SHA256SUMS</a></div>
+</div></section><section class="section "><div class="wrap"><div class="grid grid-2">
+<article class="card"><div class="card-icon">&gt;_</div><h3>Terminal & workspace</h3><p>Local terminal (Termux shell), tabs, search, font settings, extra-key row and built-in offline guide.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>SSH, SFTP, tmux, ProxyJump</h3><p>Profiles and groups, key/password/SSH Agent auth, host-key verification, persistent tmux sessions, jump hosts, SFTP file manager.</p></article>
+<article class="card"><div class="card-icon">✦</div><div class="card-badge"><span class="badge badge-neutral">Limitation</span></div><h3>Flux AI in the SSH session</h3><p>Codex runs inside the SSH server workspace. There are no built-in OpenCode or OpenAI-compatible API panels on Android — CLI tools can be run in the terminal/tmux.</p></article>
+<article class="card"><div class="card-icon">▣</div><h3>FluxShell Remote</h3><p>Remote control client for a Windows PC: E2EE desktop view, touchpad gestures, zoom, monitors, quality/FPS, view-only, clipboard, terminal, files, monitoring, processes, power.</p></article>
+<article class="card"><div class="card-icon">⇄</div><h3>Sync 2.0 · E2EE</h3><p>Two-way sync of profiles, settings and (with consent) SSH passwords; LAN, Cloud, Self-hosted and AUTO; Self-hosted Relay sign-in over HTTPS with a non-standard port.</p></article>
+<article class="card"><div class="card-icon">⛨</div><h3>No-secrets Remote diagnostics</h3><p>Local log with ports, transport, operations, decisions and error codes only — never passwords, keys, screen/file or clipboard content.</p></article>
+</div></div></section><section class="section section-alt"><div class="wrap"><p class="eyebrow">INSTALLATION</p><h2>Install and verify the APK</h2>
+<div class="grid grid-2"><div class="panel"><h3>1. Download the signed APK</h3><p><code>FluxShell-0.1.0-alpha.4.5.4-arm64.apk</code> (ARM64, <code>com.fluxshell</code>, versionCode 29, 41.5 MiB) from the official release only.</p><div class="btn-row"><a class="btn btn-primary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/FluxShell-0.1.0-alpha.4.5.4-arm64.apk">Download APK</a><a class="btn btn-secondary btn-sm" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.4">Release page</a></div></div>
+<div class="panel"><h3>2. Verify SHA-256</h3><p>Compare the checksum with <code>SHA256SUMS.txt</code> and the release page. Signed with the existing FluxShell certificate (<code>CN=FluxShell, O=FluxShell</code>), v1/v2/v3 schemes.</p><p class="hash"><code>ac18768d109db64bf8500196e7c31cbf262db5b22579781e60e0e66030de8cc3</code></p></div>
+<div class="panel"><h3>3. Install</h3><p>Allow installation from the chosen source and install the APK. Updating over previous versions with the same certificate keeps data (versionCode 29 &gt; 28).</p></div>
+<div class="panel"><h3>4. Auto-updates and F-Droid</h3><p>The built-in <code>FluxUpdater</code> reads the HTTPS manifest <code>app-update.json</code> (Alpha channel; Stable has no release yet), verifies SHA-256, version, package and certificate, and offers installation only after user confirmation. F-Droid builds (<code>-PfluxshellFdroid=true</code>) disable self-update. F-Droid notes: <a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/fdroid/README.md">docs/fdroid/README.md</a>.</p></div></div></div></section><section class="section "><div class="wrap"><div class="notice notice-warn"><h3>Known Android limitations</h3><ul>
+<li><strong>A live Android session via Relay is not yet confirmed</strong>; no physical Android device is available in the build environment — UI, gestures and manual Remote confirmation on a device were not tested.</li>
+<li>Verified: APK 4.5.4 build, existing signing certificate, <code>FluxRelayUrlTest</code> unit tests (4/4), Remote LAN integration and protocol-level public HTTPS/WSS.</li>
+<li>No Android-as-host Remote and no unattended access; no independent security audit yet.</li></ul></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — terminal, SSH/SFTP and remote control for Android and Windows.</p><p class="note">Alpha · pre-release</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs-en.html">Docs</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Releases</a><a href="https://github.com/FluxShell/fluxshell-repository">APT repository</a><a href="packages-en.html">Package catalog</a><a href="privacy-en.html">Privacy</a>
+</div></div></footer>
+</body></html>

@@ -1,20 +1,48 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Documentation — FluxShell</title><link rel="stylesheet" href="style.css"><meta name="description" content="Official FluxShell documentation: installation, commands, packages, SSH and SFTP."><meta name="theme-color" content="#090f14"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="canonical" href="https://fluxshell.github.io/docs-en.html"><link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/docs.html"><link rel="alternate" hreflang="en" href="https://fluxshell.github.io/docs-en.html"><link rel="alternate" hreflang="x-default" href="https://fluxshell.github.io/docs-en.html"><meta property="og:type" content="website"><meta property="og:site_name" content="FluxShell"><meta property="og:title" content="Documentation — FluxShell"><meta property="og:description" content="Official FluxShell documentation: installation, commands, packages, SSH and SFTP."><meta property="og:url" content="https://fluxshell.github.io/docs-en.html"></head><body><header><nav class="wrap"><a class="brand" href="en.html">FluxShell</a><div class="navlinks"><a href="changelog-en.html">Release history</a><a href="packages-en.html">Package catalog</a><a href="download-en.html">Download</a><a href="docs.html">RU</a></div></nav></header><main class="wrap docs"><p class="eyebrow">FLUXSHELL GUIDE</p><h1>Documentation</h1><div class="docs-layout"><aside><a href="#guide-1">Installation</a>
-<a href="#guide-2">First launch</a>
-<a href="#guide-3">Packages</a>
-<a href="#guide-4">SSH</a>
-<a href="#guide-5">SFTP</a>
-<a href="#guide-6">SSH keys</a>
-<a href="#guide-7">Troubleshooting</a>
-<a href="#guide-8">Experimental features</a></aside><div><article class="guide" id="guide-1"><h2>Installation</h2><p>Download the appropriate APK from the download center. Open it, confirm installation and launch FluxShell.</p></article>
-<article class="guide" id="guide-2"><h2>First launch</h2><p>Allow the terminal environment to initialize. Check your working directory and available commands.</p><pre><code>pwd
-ls
-whoami</code></pre></article>
-<article class="guide" id="guide-3"><h2>Packages</h2><p>Refresh the repository index and search for the required package before installation.</p><pre><code>pkg update
-pkg search git
-pkg install git</code></pre></article>
-<article class="guide" id="guide-4"><h2>SSH</h2><p>Connect to your server. Verify its host key fingerprint before accepting the first connection.</p><pre><code>ssh user@example.com</code></pre></article>
-<article class="guide" id="guide-5"><h2>SFTP</h2><p>Use SFTP to transfer files. Replace the example hostname with your server address.</p><pre><code>sftp user@example.com</code></pre></article>
-<article class="guide" id="guide-6"><h2>SSH keys</h2><p>Generate a key if necessary and protect it with a passphrase. Never share your private key.</p><pre><code>ssh-keygen -t ed25519</code></pre></article>
-<article class="guide" id="guide-7"><h2>Troubleshooting</h2><p>Check available storage, connectivity and error messages. Do not clear application data without a backup.</p><pre><code>df -h
-pkg list-installed</code></pre></article>
-<article class="guide" id="guide-8"><h2>Experimental features</h2><p>ProxyJump, SSH Agent, notifications and the graphical package manager are part of Alpha 3.5 development. Feature availability depends on your installed version.</p></article></div></div></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install and setup — FluxShell</title>
+<meta name="description" content="FluxShell installation, setup and documentation links">
+<link rel="canonical" href="https://fluxshell.github.io/docs-en.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/docs-en.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/docs.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="Install and setup — FluxShell">
+<meta property="og:description" content="FluxShell installation, setup and documentation links">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/docs-en.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="en.html">Home</a><a href="android-en.html">Android</a><a href="desktop-en.html">Desktop</a><a href="relay-en.html">Relay</a><a href="download-en.html">Download</a><a href="docs-en.html" class="active">Install &amp; setup</a><a href="changelog-en.html">Changelog</a><a href="faq-en.html">FAQ</a><a href="security-en.html">Security</a>
+<a class="lang-switch" href="docs.html" lang="ru">RU</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">DOCUMENTATION</p><h1>Install and <em>set up</em></h1><p class="lead">Short guides for installation, SSH/SFTP, Sync 2.0, Remote and a self-hosted Relay. Full documentation lives in the source repository.</p>
+
+<div class="btn-row"><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/tree/main/docs">Documentation on GitHub</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/USER-GUIDE.md">User guide</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/issues">Ask a question / Issues</a></div>
+</div></section><section class="section section-alt"><div class="wrap"><div class="grid grid-2">
+<div class="panel"><h3>Android: quick start</h3><ol class="steps"><li>Download and install the signed APK 0.1.0-alpha.4.5.4 from <a href="download-en.html">Downloads</a>.</li><li>Open the SSH hub, create a profile (host, port, user, key/password/SSH Agent), optionally enable ProxyJump and tmux.</li><li>To sync: Devices → pair by QR/code → compare SAS on both devices → choose categories.</li><li>Self-hosted Relay: Server connection → Self-hosted/AUTO → full HTTPS URL (port allowed) → Sign in.</li><li>Remote: enable remote control on Windows and grant permissions to the device; every session requires confirmation on the PC.</li></ol></div>
+<div class="panel"><h3>Windows: quick start</h3><ol class="steps"><li>Download <code>FluxShell-0.1.0-alpha.8.4-Setup-x64.exe</code>, verify SHA-256 and install.</li><li>Terminal: choose PowerShell/CMD/WSL; optionally configure SSH/SFTP and tmux sessions.</li><li>Flux AI: configure Codex/OpenCode or an OpenAI-compatible API with your own key (DPAPI).</li><li>Sync 2.0/Remote: Devices and Server connection — LAN or Relay; confirm SAS and permissions.</li><li>Updates: Settings → Updates, Alpha/Stable channel, user-initiated download and SHA-256 verification.</li></ol></div>
+<div class="panel"><h3>SSH, SFTP, tmux, ProxyJump</h3><p>Profiles support groups, favorites, KeepAlive, timeouts, reconnect and persistent tmux sessions. SFTP client: dual-pane manager, transfer queue, cancel/retry, editor. ProxyJump is configured as a chain of jump hosts in the profile.</p></div>
+<div class="panel"><h3>Sync 2.0 · E2EE</h3><p>Categories: profiles and key metadata, terminal/appearance settings, SSH passwords and key passphrases (separate consent). Private SSH keys and AI keys are never transferred. Conflicts and mass deletions require user decisions. Details: <a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/SYNC-PROTOCOL-V2.md">SYNC-PROTOCOL-V2.md</a>.</p></div>
+<div class="panel"><h3>FluxShell Remote</h3><p>Off by default. Enabled on Windows; permissions are granted per trusted device. Transport: LAN (TLS 47824) or Relay (E2EE over WSS). Every session requires confirmation on the PC; the indicator and disconnect button are always visible. Unattended access is not available.</p></div>
+<div class="panel"><h3>Self-hosted Relay on a VPS</h3><p>Full step-by-step guide on the <a href="relay-en.html">FluxShell Relay</a> page: Ubuntu 24.04, Docker Compose + Caddy (automatic HTTPS), closed registration, gen-secrets, backups, resource limits and reverse-proxy guidance.</p></div>
+</div></div></section><section class="section "><div class="wrap"><p class="eyebrow">DOCUMENTATION LINKS</p><h2>Repository materials</h2><div class="link-grid">
+<a href="https://github.com/FluxShell/fluxshell-app/blob/main/README.md">README (RU/EN)</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/ARCHITECTURE.md">Architecture</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/THREAT-MODEL.md">Threat model</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/SECURITY-REPORT.md">Security report</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/TEST-REPORT.md">Test report</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/UPDATE-MANIFESTS.md">Update manifests</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/BUILDING.md">Building from source</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/fdroid/README.md">F-Droid</a><a href="https://github.com/FluxShell/fluxshell-repository">APT repository</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — terminal, SSH/SFTP and remote control for Android and Windows.</p><p class="note">Alpha · pre-release</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs-en.html">Docs</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Releases</a><a href="https://github.com/FluxShell/fluxshell-repository">APT repository</a><a href="packages-en.html">Package catalog</a><a href="privacy-en.html">Privacy</a>
+</div></div></footer>
+</body></html>

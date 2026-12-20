@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Безопасность — FluxShell</title>
+<meta name="description" content="FluxShell security model, E2EE, updates and vulnerability reporting">
+<link rel="canonical" href="https://fluxshell.github.io/security.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/security.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/security-en.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="Безопасность — FluxShell">
+<meta property="og:description" content="FluxShell security model, E2EE, updates and vulnerability reporting">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/security.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Главная</a><a href="android.html">Android</a><a href="desktop.html">Desktop</a><a href="relay.html">Relay</a><a href="download.html">Скачать</a><a href="docs.html">Установка</a><a href="changelog.html">Обновления</a><a href="faq.html">FAQ</a><a href="security.html" class="active">Безопасность</a>
+<a class="lang-switch" href="security-en.html" lang="en">EN</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">БЕЗОПАСНОСТЬ</p><h1>Безопасность <em>по умолчанию</em></h1><p class="lead">FluxShell не ослабляет HTTPS, E2EE и ограничения доступа. Секреты не публикуются в репозиториях, релизах и на сайте.</p>
+
+<div class="btn-row"><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/blob/main/SECURITY.md">Политика безопасности</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/THREAT-MODEL.md">Модель угроз</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/issues">Сообщить об уязвимости</a></div>
+</div></section><section class="section section-alt"><div class="wrap"><div class="grid grid-2">
+<article class="card"><div class="card-icon">⛨</div><h3>E2EE v2 (Sync 2.0 и Remote)</h3><p>ECDSA P-256 (подписи), ECDH P-256 + HKDF-SHA256 (ключи), AES-256-GCM (шифрование), раздельные ключи по назначению (sync/remote/control/pairing), TLS 1.2/1.3 с проверкой сертификатов, защита от повторов. Relay хранит и пересылает только непрозрачные зашифрованные конверты.</p></article>
+<article class="card"><div class="card-icon">⚿</div><h3>Ключи устройства</h3><p>Windows — DPAPI (CurrentUser), Android — Android Keystore. Пароли Relay — scrypt, MFA — TOTP, защита от перебора, отзыв устройств. Приватные SSH-ключи и AI-ключи никогда не синхронизируются.</p></article>
+<article class="card"><div class="card-icon">▣</div><h3>Привязка и Remote</h3><p>Одноразовый 6-значный код (5 минут), взаимное SAS-подтверждение (3+3 цифры), несовпадение SAS отклоняет привязку. Remote выключен по умолчанию, права выдаются конкретному устройству, каждый сеанс подтверждается на управляемом ПК; unattended-доступ отсутствует.</p></article>
+<article class="card"><div class="card-icon">↻</div><h3>Обновления</h3><p>Android: HTTPS-манифест, SHA-256, versionCode/versionName, packageName и сертификат подписи APK; установка после подтверждения; F-Droid-сборка без self-update. Windows: HTTPS-манифест без редиректов, официальный URL, размер и SHA-256 установщика; без автоустановки.</p></article>
+<article class="card"><div class="card-icon">◎</div><h3>Диагностика без секретов</h3><p>Журнал Remote содержит только порты, транспорт, операции, решения и коды ошибок — без паролей, ключей, содержимого экрана, файлов и буфера обмена. Манифесты обновлений не содержат секретов.</p></article>
+<article class="card"><div class="card-icon">!</div><div class="card-badge"><span class="badge badge-warn">Важно</span></div><h3>Честные ограничения</h3><p>Независимый аудит безопасности не проводился; физическое Android-устройство и живой сеанс через Relay не проверялись; alpha-установщики Windows не подписаны Authenticode (проверяйте SHA-256); Docker Compose/Caddy/HTTPS не запускались в среде разработки.</p></article>
+</div></div></section><section class="section "><div class="wrap"><div class="notice notice-info"><h3>Сообщение об уязвимости</h3><p>Не открывайте публичные issue для проблем безопасности. Используйте приватные GitHub Security Advisories в репозитории <a href="https://github.com/FluxShell/fluxshell-app/security/advisories/new">fluxshell-app</a> и только изолированные тестовые данные. Подробнее: <a href="https://github.com/FluxShell/fluxshell-app/blob/main/SECURITY.md">SECURITY.md</a>, <a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/SECURITY-REPORT.md">SECURITY-REPORT.md</a>, <a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/THREAT-MODEL.md">THREAT-MODEL.md</a>.</p></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — терминал, SSH/SFTP и удалённое управление для Android и Windows.</p><p class="note">Alpha · предварительная версия</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs.html">Документация</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Релизы</a><a href="https://github.com/FluxShell/fluxshell-repository">APT-репозиторий</a><a href="packages.html">Каталог пакетов</a><a href="privacy.html">Конфиденциальность</a>
+</div></div></footer>
+</body></html>

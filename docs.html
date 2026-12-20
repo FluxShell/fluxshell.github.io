@@ -1,20 +1,48 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Документация — FluxShell</title><link rel="stylesheet" href="style.css"><meta name="description" content="Официальная документация FluxShell: установка, команды, пакеты, SSH и SFTP."><meta name="theme-color" content="#090f14"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="canonical" href="https://fluxshell.github.io/docs.html"><link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/docs.html"><link rel="alternate" hreflang="en" href="https://fluxshell.github.io/docs-en.html"><link rel="alternate" hreflang="x-default" href="https://fluxshell.github.io/docs-en.html"><meta property="og:type" content="website"><meta property="og:site_name" content="FluxShell"><meta property="og:title" content="Документация — FluxShell"><meta property="og:description" content="Официальная документация FluxShell: установка, команды, пакеты, SSH и SFTP."><meta property="og:url" content="https://fluxshell.github.io/docs.html"></head><body><header><nav class="wrap"><a class="brand" href="index.html">FluxShell</a><div class="navlinks"><a href="changelog.html">История обновлений</a><a href="packages.html">Каталог пакетов</a><a href="download.html">Скачать</a><a href="docs-en.html">EN</a></div></nav></header><main class="wrap docs"><p class="eyebrow">FLUXSHELL GUIDE</p><h1>Документация</h1><div class="docs-layout"><aside><a href="#guide-1">Установка</a>
-<a href="#guide-2">Первый запуск</a>
-<a href="#guide-3">Пакеты</a>
-<a href="#guide-4">SSH</a>
-<a href="#guide-5">SFTP</a>
-<a href="#guide-6">SSH-ключи</a>
-<a href="#guide-7">Диагностика</a>
-<a href="#guide-8">Экспериментальные возможности</a></aside><div><article class="guide" id="guide-1"><h2>Установка</h2><p>Скачайте подходящий APK из центра скачивания. Откройте файл, подтвердите установку и запустите FluxShell.</p></article>
-<article class="guide" id="guide-2"><h2>Первый запуск</h2><p>Дождитесь подготовки терминального окружения. Проверьте рабочую директорию и доступные команды.</p><pre><code>pwd
-ls
-whoami</code></pre></article>
-<article class="guide" id="guide-3"><h2>Пакеты</h2><p>Обновите индекс репозитория и найдите необходимый пакет перед установкой.</p><pre><code>pkg update
-pkg search git
-pkg install git</code></pre></article>
-<article class="guide" id="guide-4"><h2>SSH</h2><p>Подключитесь к своему серверу. Проверьте отпечаток ключа сервера перед подтверждением первого подключения.</p><pre><code>ssh user@example.com</code></pre></article>
-<article class="guide" id="guide-5"><h2>SFTP</h2><p>Для передачи файлов используйте SFTP. Замените пример адресом своего сервера.</p><pre><code>sftp user@example.com</code></pre></article>
-<article class="guide" id="guide-6"><h2>SSH-ключи</h2><p>Создайте ключ при необходимости и защитите его парольной фразой. Не передавайте никому закрытый ключ.</p><pre><code>ssh-keygen -t ed25519</code></pre></article>
-<article class="guide" id="guide-7"><h2>Диагностика</h2><p>Проверьте свободное место, доступность сети и сообщения об ошибках. Не удаляйте данные приложения без резервной копии.</p><pre><code>df -h
-pkg list-installed</code></pre></article>
-<article class="guide" id="guide-8"><h2>Экспериментальные возможности</h2><p>ProxyJump, SSH Agent, уведомления и графический менеджер пакетов входят в разрабатываемую Alpha 3.5. Доступность функций зависит от установленной версии.</p></article></div></div></main></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Установка и настройка — FluxShell</title>
+<meta name="description" content="FluxShell installation, setup and documentation links">
+<link rel="canonical" href="https://fluxshell.github.io/docs.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/docs.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/docs-en.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="Установка и настройка — FluxShell">
+<meta property="og:description" content="FluxShell installation, setup and documentation links">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/docs.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Главная</a><a href="android.html">Android</a><a href="desktop.html">Desktop</a><a href="relay.html">Relay</a><a href="download.html">Скачать</a><a href="docs.html" class="active">Установка</a><a href="changelog.html">Обновления</a><a href="faq.html">FAQ</a><a href="security.html">Безопасность</a>
+<a class="lang-switch" href="docs-en.html" lang="en">EN</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">ДОКУМЕНТАЦИЯ</p><h1>Установка и <em>настройка</em></h1><p class="lead">Краткие инструкции по установке, настройке SSH/SFTP, Sync 2.0, Remote и самостоятельного Relay. Полная документация — в репозитории исходников.</p>
+
+<div class="btn-row"><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/tree/main/docs">Документация в GitHub</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/USER-GUIDE.md">Руководство пользователя</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/issues">Задать вопрос / Issues</a></div>
+</div></section><section class="section section-alt"><div class="wrap"><div class="grid grid-2">
+<div class="panel"><h3>Android: быстрый старт</h3><ol class="steps"><li>Скачайте и установите подписанный APK 0.1.0-alpha.4.5.4 из <a href="download.html">раздела загрузки</a>.</li><li>Откройте SSH-центр, создайте профиль (хост, порт, пользователь, ключ/пароль/SSH Agent), при необходимости включите ProxyJump и tmux.</li><li>Для синхронизации: «Устройства» → привязка по QR/коду → сверьте SAS на обоих устройствах → выберите категории.</li><li>Для Self-hosted Relay: «Сервер подключения» → Self-hosted/AUTO → полный HTTPS-адрес (можно с портом) → «Войти».</li><li>Для Remote: на Windows включите удалённое управление и выдайте разрешения устройству; каждый сеанс подтверждается на ПК.</li></ol></div>
+<div class="panel"><h3>Windows: быстрый старт</h3><ol class="steps"><li>Скачайте <code>FluxShell-0.1.0-alpha.8.4-Setup-x64.exe</code>, сверьте SHA-256 и установите.</li><li>Терминал: выберите PowerShell/CMD/WSL; при необходимости SSH/SFTP и tmux-сессии.</li><li>Flux AI: настройте Codex/OpenCode или OpenAI-совместимый API с собственным ключом (DPAPI).</li><li>Sync 2.0/Remote: «Устройства» и «Сервер подключения» — LAN или Relay; подтвердите SAS и разрешения.</li><li>Обновления: «Настройки → Обновления», канал Alpha/Stable, скачивание и проверка SHA-256 по вашему действию.</li></ol></div>
+<div class="panel"><h3>SSH, SFTP, tmux, ProxyJump</h3><p>Профили поддерживают группы, избранное, KeepAlive, тайм-ауты, переподключение и постоянные tmux-сессии. SFTP-клиент: двухпанельный менеджер, очередь передач, отмена/повтор, редактор. ProxyJump настраивается цепочкой jump-хостов в профиле.</p></div>
+<div class="panel"><h3>Sync 2.0 · E2EE</h3><p>Категории: профили и метаданные ключей, настройки терминала/оформления, пароли SSH и парольные фразы (отдельное согласие). Приватные SSH-ключи и AI-ключи не передаются. Конфликты и массовые удаления требуют решения пользователя. Подробно: <a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/SYNC-PROTOCOL-V2.md">SYNC-PROTOCOL-V2.md</a>.</p></div>
+<div class="panel"><h3>FluxShell Remote</h3><p>По умолчанию выключен. Включается на Windows; разрешения выдаются конкретному доверенному устройству. Транспорт: LAN (TLS 47824) или Relay (E2EE поверх WSS). Каждый сеанс требует подтверждения на ПК; индикатор и кнопка отключения всегда видимы. Unattended-доступ отсутствует.</p></div>
+<div class="panel"><h3>Self-hosted Relay на VPS</h3><p>Полная пошаговая инструкция — на странице <a href="relay.html">FluxShell Relay</a>: Ubuntu 24.04, Docker Compose + Caddy (автоматический HTTPS), закрытая регистрация, gen-secrets, резервное копирование, ограничения ресурсов и рекомендации для reverse proxy.</p></div>
+</div></div></section><section class="section "><div class="wrap"><p class="eyebrow">ССЫЛКИ НА ДОКУМЕНТАЦИЮ</p><h2>Материалы в репозитории</h2><div class="link-grid">
+<a href="https://github.com/FluxShell/fluxshell-app/blob/main/README.md">README (RU/EN)</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/ARCHITECTURE.md">Архитектура</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/THREAT-MODEL.md">Модель угроз</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/SECURITY-REPORT.md">Отчёт по безопасности</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/TEST-REPORT.md">Отчёт о тестировании</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/UPDATE-MANIFESTS.md">Манифесты обновлений</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/BUILDING.md">Сборка из исходников</a><a href="https://github.com/FluxShell/fluxshell-app/blob/main/docs/fdroid/README.md">F-Droid</a><a href="https://github.com/FluxShell/fluxshell-repository">APT-репозиторий</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="index.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — терминал, SSH/SFTP и удалённое управление для Android и Windows.</p><p class="note">Alpha · предварительная версия</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs.html">Документация</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Релизы</a><a href="https://github.com/FluxShell/fluxshell-repository">APT-репозиторий</a><a href="packages.html">Каталог пакетов</a><a href="privacy.html">Конфиденциальность</a>
+</div></div></footer>
+</body></html>

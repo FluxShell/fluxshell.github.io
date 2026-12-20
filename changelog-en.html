@@ -1,87 +1,40 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Release history — FluxShell</title><link rel="stylesheet" href="style.css"><meta name="description" content="FluxShell release history and development roadmap."><meta name="theme-color" content="#090f14"><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="canonical" href="https://fluxshell.github.io/changelog-en.html"><link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/changelog.html"><link rel="alternate" hreflang="en" href="https://fluxshell.github.io/changelog-en.html"><link rel="alternate" hreflang="x-default" href="https://fluxshell.github.io/changelog-en.html"><meta property="og:type" content="website"><meta property="og:site_name" content="FluxShell"><meta property="og:title" content="Release history — FluxShell"><meta property="og:description" content="FluxShell release history and development roadmap."><meta property="og:url" content="https://fluxshell.github.io/changelog-en.html"></head><body><header><nav class="wrap"><a class="brand" href="en.html">FluxShell</a><div class="navlinks"><a href="download-en.html">APK</a><a href="docs-en.html">Docs</a><a href="packages-en.html">Packages</a><a class="language" href="changelog.html">RU</a></div></nav></header><main class="wrap releases"><article class=release data-flux-release=alpha432><p class=eyebrow>PRE-RELEASE</p><h2>FluxShell Alpha 4.3.2</h2><p>Build 14 · ARM64</p><p>Removed duplicate notification icons. Localization and Connection Guard preserved.</p><div class=asset><a href=https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.3.2/FluxShell-0.1.0-alpha.4.3.2-arm64.apk>Download APK</a><code>sha256:c85c9e5fdd2b60ab0f7264c8beab3d4c4944b5e743868d460ba3981af1978d7d</code></div><p><a href=https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.3.2>GitHub Release</a></p></article><article class=release data-flux-release=alpha431><p class=eyebrow>PRE-RELEASE · 2026-12-17</p><h2>FluxShell Alpha 4.3.1</h2><p>Build 13 · ARM64 · 41.01 MiB</p><p>Full UI redesign, navigation, SSH, SFTP, package tools, localized notifications and updater fixes.</p><div class=asset><a href=https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.3.1/FluxShell-0.1.0-alpha.4.3.1-arm64.apk>Download APK</a><code>sha256:2678189b1613c4b9ff1eec328f401b7b8d62bf8cba98b97120ed527a4311547d</code></div><p><a href=https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.3.1>GitHub Release</a> · <a href=https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.3.1/SHA256SUMS.txt>SHA256SUMS.txt</a></p><details><summary>Release notes</summary><pre># FluxShell Alpha 4.3.1 — Full UI Redesign
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog — FluxShell</title>
+<meta name="description" content="FluxShell release history">
+<link rel="canonical" href="https://fluxshell.github.io/changelog-en.html">
+<link rel="alternate" hreflang="en" href="https://fluxshell.github.io/changelog-en.html">
+<link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/changelog.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<meta property="og:title" content="Changelog — FluxShell">
+<meta property="og:description" content="FluxShell release history">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fluxshell.github.io/changelog-en.html">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav-wrap">
+<a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<label for="nav-toggle" class="nav-burger" aria-hidden="true">☰</label>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="en.html">Home</a><a href="android-en.html">Android</a><a href="desktop-en.html">Desktop</a><a href="relay-en.html">Relay</a><a href="download-en.html">Download</a><a href="docs-en.html">Install &amp; setup</a><a href="changelog-en.html" class="active">Changelog</a><a href="faq-en.html">FAQ</a><a href="security-en.html">Security</a>
+<a class="lang-switch" href="changelog.html" lang="ru">RU</a>
+</nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">CHANGELOG</p><h1>What is new in <em>FluxShell</em></h1><p class="lead">Key changes across Android, Windows and Relay. Full history and all previous releases remain on GitHub.</p>
 
-Build 13 | ARM64 | 17.12.2026
-
-## Interface
-- Unified FluxUI design system, new F logo, updated icons, cards, buttons and dialogs.
-- Light and dark palettes for main screens and improved system insets.
-
-## Navigation
-- Redesigned Home, bottom navigation, terminal, server, file and package centers.
-- Improved Back navigation, SSH transitions and terminal drawer positioning.
-
-## Settings
-- Fullscreen searchable settings, font controls, SSH defaults, settings import/export, extra keyboard editor, theme studio, diagnostics and background operation controls.
-
-## SSH and workspaces
-- Redesigned SSH profiles, connection editor, key manager, monitoring, Docker, Podman, tmux and split-terminal controls.
-- Improved SSH Agent launch navigation.
-
-## Files
-- Updated local file manager, SFTP browser, transfer controls, code editor, large-file editor, search panels and image viewer.
-
-## Packages
-- Redesigned package manager, search, categories, details, operation plans, package journal, migration dialogs and command library.
-
-## Notifications
-- New F branding, Russian and English localization, session and task plurals, connection guard controls and network status labels.
-
-## Updates
-- Fullscreen update settings, installed version display and automatic checks.
-- Fixed legacy manifest compatibility while retaining strict validation for new releases.
-
-## Quality assurance
-- Gradle build and Android Lint passed.
-- Updater regression tests: 12/12 passed.
-- APK resources, integrity and signing certificate verified.
-- Existing signing identity preserved for in-place upgrades.
-
-## Known limitations
-- Experimental alpha release; complete device QA is ongoing.
-- Some specialized tools use a dark-only palette.
-- Android may require a reboot to refresh cached icons.
-- Update discovery opens the official website rather than installing automatically.
-
-## Installation
-Install over existing FluxShell without uninstalling it. ARM64 devices only.
-</pre></details></article><p class="eyebrow">FLUXSHELL DEVELOPMENT</p><h1>Release history</h1><article class="release"><p class="eyebrow">PRE-RELEASE · 2026-12-13</p><h2>FluxShell: python-pip_26.3-1_all.deb</h2><details><summary>Original release notes</summary><pre>FluxShell package update: python-pip_26.3-1_all.deb. Signed APT index passed dependency simulations. Additional source materials supplied; full license compliance is not independently certified.</pre></details><a href="https://github.com/FluxShell/fluxshell-releases/releases/tag/python-pip-26.3-1">GitHub Release</a></article><article class="release"><p class="eyebrow">PRE-RELEASE · 2026-12-13</p><h2>FluxShell Repository Expansion - 2026-12-13</h2><details><summary>Original release notes</summary><pre># FluxShell repository expansion
-
-217 DEB files, including 215 stable APT entries.
-Two packages require Clang and are excluded from the stable index.
-Additional historical recipes and recovered source archives.
-Source provenance and license completeness remain under review.
-Previous source materials: https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.3.4
-</pre></details><a href="https://github.com/FluxShell/fluxshell-releases/releases/tag/repository-2026-12-13">GitHub Release</a></article><article class="release"><p class="eyebrow">PRE-RELEASE · 2026-12-13</p><h2>FluxShell Alpha 3.4</h2><details><summary>Original release notes</summary><pre># FluxShell Alpha 3.4
-
-Private testing build for ARM64 Android devices.
-
-## Changes
-
-- Design 2.0 and improved terminal tabs.
-- SSH Engine Rev. 10 with configurable reconnect and timeout settings.
-- Graphical SFTP file manager, upload, download, text preview and CHMOD.
-- Split Screen with two terminal sessions.
-- Keyboard Studio, Command Library, Theme Studio and Terminal Search.
-- Bootstrap with 94 verified packages.
-- Migration support for existing installations.
-
-## Verification
-
-78 automated checks passed. APK signature matches Alpha 3.3. Android device acceptance testing remains pending. Safe rename on OpenSSH is limited.
-
-## Build information
-
-Version code: 7
-
-Package ID: com.fluxshell
-
-Architecture: arm64-v8a
-
-## Source references
-
-- fluxshell-app: https://github.com/FluxShell/fluxshell-app/tree/31b7cc6db6e36f8a97a582e3cae9a2bec6855563
-- fluxshell-packages: https://github.com/FluxShell/fluxshell-packages/tree/7b7244c7e0f4240131a19f5b6f4ce88e5c30f450
-- fluxshell-repository: https://github.com/FluxShell/fluxshell-repository/tree/eaf25b4daae840a5880632d14ef65996ba4c8f44
-
-Public distribution is pending source compliance review.
-</pre></details><a href="https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.3.4">GitHub Release</a></article><section class="roadmap"><h2>Roadmap</h2><article class="release"><p class="eyebrow">IN DEVELOPMENT</p><h2>Alpha 3.5</h2><p>ProxyJump, SSH Agent, notifications, settings and graphical package manager. Repository expansion and testing.</p></article><article class="release"><p class="eyebrow">PLANNED</p><h2>Alpha 4.0</h2><p>Planned: file manager, code editor, workspaces, scripts and monitoring.</p></article></section></main></body></html>
+<div class="btn-row"><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases">fluxshell-releases releases</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-app/releases">Source releases</a></div>
+</div></section><section class="section "><div class="wrap"><article class="changelog-item"><div class="ch-top"><h3>Desktop 0.1.0-alpha.8.4</h3><span class="meta">2026-12-20</span></div><p>Safe update checks: Alpha/Stable channels, HTTPS manifest without redirects, installer SHA-256, startup notification, no automatic install. 178 PASS / 0 FAIL.</p><p><a class="text-link" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.4">GitHub release →</a></p></article><article class="changelog-item"><div class="ch-top"><h3>Android 0.1.0-alpha.4.5.4</h3><span class="meta">2026-12-20</span></div><p>Fixed https_required on Self-hosted Relay sign-in: URL is saved before sign-in, empty URL → relay_not_configured, non-standard HTTPS port, old credentials reset on URL change. versionCode 29; signed with the existing certificate. FluxRelayUrlTest 4/4 PASS.</p><p><a class="text-link" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.4">GitHub release →</a></p></article><article class="changelog-item"><div class="ch-top"><h3>Desktop 0.1.0-alpha.8.3</h3><span class="meta">2026-12-19</span></div><p>Typed Relay URL is saved before actions; unified behavior with Android; 164 PASS.</p><p><a class="text-link" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.3">GitHub release →</a></p></article><article class="changelog-item"><div class="ch-top"><h3>Android 0.1.0-alpha.4.5.3</h3><span class="meta">2026-12-19</span></div><p>Fixed Remote unknown_operation: dedicated Remote port 47824 (sync 47823 unchanged). No-secrets Remote diagnostics, clear errors.</p></article><article class="changelog-item"><div class="ch-top"><h3>Desktop 0.1.0-alpha.8.2</h3><span class="meta">2026-12-19</span></div><p>Remote host advertises remotePort 47824 during pairing; Remote diagnostics; IRemoteHostShell and isolated integration host.</p></article><article class="changelog-item"><div class="ch-top"><h3>Relay 1.0.0</h3><span class="meta">2026-12-19</span></div><p>First release of standalone FluxShell Relay: scrypt accounts, TOTP MFA, quotas, WebSocket device channel, opaque E2EE envelope queue, admin UI, healthcheck, backups, Docker Compose + Caddy.</p><p><a class="text-link" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/relay-v1.0.0">GitHub release →</a></p></article><article class="changelog-item"><div class="ch-top"><h3>Desktop 0.1.0-alpha.8.1 / Android 4.5.2</h3><span class="meta">2026-12-19</span></div><p>Android↔Windows pairing fixes (pid, confirmation wait, SAS, clear errors), new pairing UI, built-in offline Help guide (28 articles RU/EN).</p></article><article class="changelog-item"><div class="ch-top"><h3>Android 0.1.0-alpha.4.5.1 / Desktop 0.1.0-alpha.8.0</h3><span class="meta">2026-12-19</span></div><p>Sync 2.0 E2EE and FluxShell Remote: desktop, gestures, terminal, files, monitoring, processes, power; Relay 1.0.0.</p></article></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid">
+<div><a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — terminal, SSH/SFTP and remote control for Android and Windows.</p><p class="note">Alpha · pre-release</p></div>
+<div class="footer-links">
+<a href="https://github.com/FluxShell">GitHub</a><a href="https://github.com/FluxShell/fluxshell-app/issues">Issues</a><a href="docs-en.html">Docs</a><a href="https://github.com/FluxShell/fluxshell-releases/releases">Releases</a><a href="https://github.com/FluxShell/fluxshell-repository">APT repository</a><a href="packages-en.html">Package catalog</a><a href="privacy-en.html">Privacy</a>
+</div></div></footer>
+</body></html>
