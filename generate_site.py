@@ -13,33 +13,33 @@ REPO_BASE = "https://fluxshell.github.io/fluxshell-repository/"
 
 REL = {
     "android": {
-        "version": "0.1.0-alpha.4.5.4", "code": 29,
-        "tag": "v0.1.0-alpha.4.5.4",
-        "apk": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/FluxShell-0.1.0-alpha.4.5.4-arm64.apk",
-        "sums": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.4/SHA256SUMS.txt",
-        "page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.4",
-        "sha": "ac18768d109db64bf8500196e7c31cbf262db5b22579781e60e0e66030de8cc3",
+        "version": "0.1.0-alpha.4.5.5", "code": 30,
+        "tag": "v0.1.0-alpha.4.5.5",
+        "apk": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.5/FluxShell-0.1.0-alpha.4.5.5-arm64.apk",
+        "sums": "https://github.com/FluxShell/fluxshell-releases/releases/download/v0.1.0-alpha.4.5.5/SHA256SUMS.txt",
+        "page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/v0.1.0-alpha.4.5.5",
+        "sha": "dbd6a09181a045471ec60a335b54773d7ad498e8bad8e78d14a2c44dc2bf4665",
         "size": "41.5 MiB",
         "cert": "ac3a688b867bce138ab9c43140e28a850919b8d44eca7bf1106920581e8b555f",
     },
     "desktop": {
-        "version": "0.1.0-alpha.8.4", "prev": "0.1.0-alpha.8.3",
-        "tag": "desktop-v0.1.0-alpha.8.4", "prev_tag": "desktop-v0.1.0-alpha.8.3",
-        "setup": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/FluxShell-0.1.0-alpha.8.4-Setup-x64.exe",
-        "sums": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.4/SHA256SUMS.txt",
-        "page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.4",
-        "sha": "1e622bdda848d18223dba3c41444b12b8616354e939bf9f101d4bb4ecc8f253d",
+        "version": "0.1.0-alpha.8.7", "prev": "0.1.0-alpha.8.6",
+        "tag": "desktop-v0.1.0-alpha.8.7", "prev_tag": "desktop-v0.1.0-alpha.8.6",
+        "setup": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.7/FluxShell-0.1.0-alpha.8.7-Setup-x64.exe",
+        "sums": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.7/SHA256SUMS.txt",
+        "page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.7",
+        "sha": "b320aa4bf8b11ab5ae2e0306376aee4542509aa1b4849e5be0f5e93bad91000f",
         "size": "45.7 MiB",
-        "prev_setup": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.3/FluxShell-0.1.0-alpha.8.3-Setup-x64.exe",
-        "prev_page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.3",
-        "prev_sha": "1333af7da082bcfa1ac14f00a520691a1fa383ccd884c18da18f3d3f7fb8271c",
+        "prev_setup": "https://github.com/FluxShell/fluxshell-releases/releases/download/desktop-v0.1.0-alpha.8.6/FluxShell-0.1.0-alpha.8.6-Setup-x64.exe",
+        "prev_page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/desktop-v0.1.0-alpha.8.6",
+        "prev_sha": "9e4f6a4a674c260a89bf6ce90a5e9ac134fb69ba6f6ac50b90a565c6d51822f8",
     },
     "relay": {
-        "version": "1.0.0", "tag": "relay-v1.0.0",
-        "archive": "https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.0/FluxShell-Relay-1.0.0-src.tar.gz",
-        "sums": "https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.0/SHA256SUMS.txt",
-        "page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/relay-v1.0.0",
-        "sha": "357ee06cbe9ded85c31e418b5dcb4c4ab1144d432c135668c3c5d4a83b85f604",
+        "version": "1.0.1", "tag": "relay-v1.0.1",
+        "archive": "https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.1/FluxShell-Relay-1.0.1-src.tar.gz",
+        "sums": "https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.1/SHA256SUMS.txt",
+        "page": "https://github.com/FluxShell/fluxshell-releases/releases/tag/relay-v1.0.1",
+        "sha": "d48f0d85b9a0a98d509ee5f440b3f88f4a514669828c60b5d1f8a310b2e62b6f",
     },
 }
 
@@ -102,17 +102,17 @@ def update_cards(lang, include_all=True):
     }
     cards = [
         f'''<article class="download-card"><div class="dc-head"><h3>{txt["android_title"]}</h3>{badge("Alpha")}</div>
-<p class="meta">0.1.0-alpha.4.5.4 · versionCode 29 · ARM64 · Signed APK</p><p>{txt["android_desc"]}</p>
+<p class="meta">0.1.0-alpha.4.5.5 · versionCode 30 · ARM64 · Signed APK</p><p>{txt["android_desc"]}</p>
 <div class="btn-row">{link_btn(a["apk"], ("Скачать APK" if ru else "Download APK"), True)}{link_btn(a["page"], M[ru]["release_notes"], small=True)}{link_btn(a["sums"], "SHA256SUMS", small=True)}</div>
 <p class="hash">SHA-256: <code>{a["sha"]}</code></p>
 <p class="note">{("Сертификат существующего ключа FluxShell: " if ru else "Existing FluxShell signing certificate: ")}<code>{a["cert"]}</code></p></article>''',
         f'''<article class="download-card"><div class="dc-head"><h3>{txt["desktop_title"]}</h3>{badge("Alpha")}</div>
-<p class="meta">0.1.0-alpha.8.4 · Windows 10/11 x64 · self-contained Setup.exe</p><p>{txt["desktop_desc"]}</p>
+<p class="meta">0.1.0-alpha.8.7 · Windows 10/11 x64 · self-contained Setup.exe</p><p>{txt["desktop_desc"]}</p>
 <div class="btn-row">{link_btn(d["setup"], ("Скачать Setup.exe" if ru else "Download Setup.exe"), True)}{link_btn(d["page"], M[ru]["release_notes"], small=True)}{link_btn(d["sums"], "SHA256SUMS", small=True)}</div>
 <p class="hash">SHA-256: <code>{d["sha"]}</code></p>
 <p class="note">{("Предыдущая версия 8.3: " if ru else "Previous 8.3 release: ")}<a href="{d["prev_page"]}">desktop-v0.1.0-alpha.8.3</a> · <a href="{d["prev_setup"]}">Setup.exe</a></p></article>''',
         f'''<article class="download-card"><div class="dc-head"><h3>{txt["relay_title"]}</h3>{badge("Alpha")}</div>
-<p class="meta">1.0.0 · Node.js 24 / Docker Compose + Caddy · GPL-3.0-only</p><p>{txt["relay_desc"]}</p>
+<p class="meta">1.0.1 · Node.js 24 / Docker Compose + Caddy · GPL-3.0-only</p><p>{txt["relay_desc"]}</p>
 <div class="btn-row">{link_btn(r["archive"], ("Скачать архив исходников" if ru else "Download source archive"), True)}{link_btn(r["page"], M[ru]["release_notes"], small=True)}{link_btn(r["sums"], "SHA256SUMS", small=True)}</div>
 <p class="hash">SHA-256: <code>{r["sha"]}</code></p></article>''',
     ]
@@ -198,15 +198,15 @@ def build_pages():
             hero_html = hero("ОФИЦИАЛЬНЫЙ ПРОЕКТ FLUXSHELL",
                 'Терминал. <em>SSH.</em><br>Удалённое управление.',
                 "FluxShell объединяет терминал, SSH/SFTP, tmux, ProxyJump, Flux AI, Sync 2.0 с E2EE и FluxShell Remote в приложениях для Android и Windows. Все текущие сборки — предварительные Alpha.",
-                link_btn(f'v0.1.0-alpha.4.5.4', "Скачать Android APK", True).replace('href="v0.1.0-alpha.4.5.4"', f'href="{REL["android"]["apk"]}"')
+                link_btn(f'v0.1.0-alpha.4.5.5', "Скачать Android APK", True).replace('href="v0.1.0-alpha.4.5.5"', f'href="{REL["android"]["apk"]}"')
                 + link_btn(REL["desktop"]["setup"], "Скачать Windows Setup.exe", True)
                 + link_btn("download.html", "Все версии и контрольные суммы")
                 + link_btn(ORG, "GitHub"),
-                badge("Alpha · 0.1.0-alpha.4.5.4 / 0.1.0-alpha.8.4", "alpha") + badge("GPL-3.0-only", "neutral") + badge("F-Droid compatible", "ok"))
+                badge("Alpha · 0.1.0-alpha.4.5.5 / 0.1.0-alpha.8.7", "alpha") + badge("GPL-3.0-only", "neutral") + badge("F-Droid compatible", "ok"))
             components = f'''<div class="grid grid-3">
-<article class="component-card"><div class="cc-top"><h3>FluxShell Android</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.4.5.4 · versionCode 29 · ARM64</p><p>Терминал на базе Termux, SSH/SFTP, tmux, ProxyJump, Flux AI в SSH-сессии, Sync 2.0 E2EE, клиент Remote, встроенное руководство (28 статей RU/EN).</p><div class="btn-row">{link_btn("android.html", "Подробнее", True, True)}{link_btn(REL["android"]["apk"], "APK", small=True)}</div></article>
-<article class="component-card"><div class="cc-top"><h3>FluxShell Desktop</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.8.4 · Windows 10/11 x64</p><p>WPF/.NET 10: ConPTY-терминал (PowerShell/CMD/WSL), SSH/SFTP, Flux AI (Codex, OpenCode, OpenAI-совместимый API), Remote-хост и клиент, безопасная проверка обновлений.</p><div class="btn-row">{link_btn("desktop.html", "Подробнее", True, True)}{link_btn(REL["desktop"]["setup"], "Setup.exe", small=True)}</div></article>
-<article class="component-card"><div class="cc-top"><h3>FluxShell Relay</h3>{badge("Alpha")}</div><p class="meta">1.0.0 · self-hosted · исходники</p><p>Собственный сервер для Sync 2.0 и Remote: аккаунты scrypt, TOTP MFA, закрытая регистрация, лимиты, WebSocket-канал устройств, непрозрачная очередь E2EE-конвертов, админ-панель.</p><div class="btn-row">{link_btn("relay.html", "Подробнее", True, True)}{link_btn(REL["relay"]["archive"], "Архив", small=True)}</div></article>
+<article class="component-card"><div class="cc-top"><h3>FluxShell Android</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.4.5.5 · versionCode 30 · ARM64</p><p>Терминал на базе Termux, SSH/SFTP, tmux, ProxyJump, Flux AI в SSH-сессии, Sync 2.0 E2EE, клиент Remote, встроенное руководство (28 статей RU/EN).</p><div class="btn-row">{link_btn("android.html", "Подробнее", True, True)}{link_btn(REL["android"]["apk"], "APK", small=True)}</div></article>
+<article class="component-card"><div class="cc-top"><h3>FluxShell Desktop</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.8.7 · Windows 10/11 x64</p><p>WPF/.NET 10: ConPTY-терминал (PowerShell/CMD/WSL), SSH/SFTP, Flux AI (Codex, OpenCode, OpenAI-совместимый API), Remote-хост и клиент, безопасная проверка обновлений.</p><div class="btn-row">{link_btn("desktop.html", "Подробнее", True, True)}{link_btn(REL["desktop"]["setup"], "Setup.exe", small=True)}</div></article>
+<article class="component-card"><div class="cc-top"><h3>FluxShell Relay</h3>{badge("Alpha")}</div><p class="meta">1.0.1 · self-hosted · исходники</p><p>Собственный сервер для Sync 2.0 и Remote: аккаунты scrypt, TOTP MFA, закрытая регистрация, лимиты, WebSocket-канал устройств, непрозрачная очередь E2EE-конвертов, админ-панель.</p><div class="btn-row">{link_btn("relay.html", "Подробнее", True, True)}{link_btn(REL["relay"]["archive"], "Архив", small=True)}</div></article>
 </div>'''
             features = f'''<p class="eyebrow">ВОЗМОЖНОСТИ</p><h2>Один инструмент для работы с серверами и компьютером</h2>
 <div class="grid grid-3">
@@ -223,7 +223,7 @@ def build_pages():
             updates = f'''<p class="eyebrow">ОБНОВЛЕНИЯ</p><h2>Безопасные обновления и раздельные каналы</h2>
 <div class="grid grid-2">
 {card("Android · FluxUpdater", "Приложение читает HTTPS-манифест <code>app-update.json</code> (schema 1, обратная совместимость), проверяет размер, SHA-256, версию и сертификат подписи APK и предлагает установку только после подтверждения. Каналы Alpha и Stable разделены; в F-Droid-сборке self-update отключён.", "↻")}
-{card("Windows · FluxShell Desktop 0.1.0-alpha.8.4+", "«Настройки → Обновления»: выбор канала Alpha/Stable, проверка по HTTPS с официального адреса без редиректов, строгая проверка манифеста и SHA-256 загружаемого установщика, уведомление при запуске. Автоматической установки нет — только по согласию пользователя.", "↻")}
+{card("Windows · FluxShell Desktop 0.1.0-alpha.8.7+", "«Настройки → Обновления»: выбор канала Alpha/Stable, проверка по HTTPS с официального адреса без редиректов, строгая проверка манифеста и SHA-256 загружаемого установщика, уведомление при запуске. Автоматической установки нет — только по согласию пользователя.", "↻")}
 </div>'''
             shots = f'''<p class="eyebrow">ИНТЕРФЕЙС</p><h2>Реальные экраны FluxShell Desktop</h2>
 <p class="lead-sm">Скриншоты получены на изолированном тестовом профиле без персональных данных. QR-код и коды привязки на экране «Устройства» относятся к временному тестовому ключу.</p>
@@ -236,8 +236,8 @@ def build_pages():
 <p class="note">Скриншоты Android-интерфейса на физическом устройстве пока не сняты; приложение проверено сборкой и автономными тестами.</p>'''
             limits = f'''<div class="notice notice-warn"><h3>{e(t["known"])}</h3><ul>
 <li>Все сборки — <strong>Alpha</strong>; возможны ошибки и несовместимости. Перед установкой сделайте резервную копию.</li>
-<li><strong>Живой сеанс Android через Relay не подтверждён</strong>: нет физического Android-устройства; проверены unit-тесты, протокольный публичный HTTPS/WSS (вход, регистрация устройства, WSS auth → hello) и LAN-интеграция.</li>
-<li>Android-клиент Remote, UI на устройстве и ручное подтверждение в модальном окне на реальном устройстве не проверялись.</li>
+<li><strong>Реальные проверки на физическом Android (iQOO I2405, Android 15, QA-сборка 4.5.5):</strong> Sync 2.0 Android↔Windows через публичный Relay (доверие по отпечатку, двустороннее применение профилей) и FluxShell Remote Android→Windows через Relay (подтверждение сеанса, экран, терминал, мониторинг, отключение) — PASS. Не проверялись Windows→Windows Remote, live MFA/приглашения/лимиты и восстановление бэкапа Relay.</li>
+<li>На физическом устройстве проверены Sync 2.0 и Remote через Relay в QA-сборке 4.5.5; Windows→Windows Remote и часть разделов Android UI не проверялись.</li>
 <li>Docker Compose/Caddy/HTTPS для Relay не запускались в среде разработки; проверены Node-тесты на loopback и публичный HTTPS/WSS на уровне протокола.</li>
 <li>Канал Stable пока не содержит релизов. Установщик Windows не имеет Authenticode-подписи — проверяйте SHA-256. Независимый аудит безопасности не проводился.</li>
 </ul></div>'''
@@ -249,11 +249,11 @@ def build_pages():
                 'Terminal. <em>SSH.</em><br>Remote control.',
                 "FluxShell combines a terminal, SSH/SFTP, tmux, ProxyJump, Flux AI, E2EE Sync 2.0 and FluxShell Remote in apps for Android and Windows. All current builds are pre-release Alpha.",
                 link_btn(REL["android"]["apk"], "Download Android APK", True) + link_btn(REL["desktop"]["setup"], "Download Windows Setup.exe", True) + link_btn("download-en.html", "All versions & checksums") + link_btn(ORG, "GitHub"),
-                badge("Alpha · 0.1.0-alpha.4.5.4 / 0.1.0-alpha.8.4", "alpha") + badge("GPL-3.0-only", "neutral") + badge("F-Droid compatible", "ok"))
+                badge("Alpha · 0.1.0-alpha.4.5.5 / 0.1.0-alpha.8.7", "alpha") + badge("GPL-3.0-only", "neutral") + badge("F-Droid compatible", "ok"))
             components = f'''<div class="grid grid-3">
-<article class="component-card"><div class="cc-top"><h3>FluxShell Android</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.4.5.4 · versionCode 29 · ARM64</p><p>Termux-based terminal, SSH/SFTP, tmux, ProxyJump, Flux AI inside the SSH session, E2EE Sync 2.0, Remote client and a built-in guide (28 articles RU/EN).</p><div class="btn-row">{link_btn("android-en.html", "Learn more", True, True)}{link_btn(REL["android"]["apk"], "APK", small=True)}</div></article>
-<article class="component-card"><div class="cc-top"><h3>FluxShell Desktop</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.8.4 · Windows 10/11 x64</p><p>WPF/.NET 10: ConPTY terminal (PowerShell/CMD/WSL), SSH/SFTP, Flux AI (Codex, OpenCode, OpenAI-compatible API), Remote host and client, safe update checks.</p><div class="btn-row">{link_btn("desktop-en.html", "Learn more", True, True)}{link_btn(REL["desktop"]["setup"], "Setup.exe", small=True)}</div></article>
-<article class="component-card"><div class="cc-top"><h3>FluxShell Relay</h3>{badge("Alpha")}</div><p class="meta">1.0.0 · self-hosted · source archive</p><p>Your own server for Sync 2.0 and Remote: scrypt accounts, TOTP MFA, closed registration, quotas, WebSocket device channel, opaque E2EE envelope queue, admin panel.</p><div class="btn-row">{link_btn("relay-en.html", "Learn more", True, True)}{link_btn(REL["relay"]["archive"], "Archive", small=True)}</div></article>
+<article class="component-card"><div class="cc-top"><h3>FluxShell Android</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.4.5.5 · versionCode 30 · ARM64</p><p>Termux-based terminal, SSH/SFTP, tmux, ProxyJump, Flux AI inside the SSH session, E2EE Sync 2.0, Remote client and a built-in guide (28 articles RU/EN).</p><div class="btn-row">{link_btn("android-en.html", "Learn more", True, True)}{link_btn(REL["android"]["apk"], "APK", small=True)}</div></article>
+<article class="component-card"><div class="cc-top"><h3>FluxShell Desktop</h3>{badge("Alpha")}</div><p class="meta">0.1.0-alpha.8.7 · Windows 10/11 x64</p><p>WPF/.NET 10: ConPTY terminal (PowerShell/CMD/WSL), SSH/SFTP, Flux AI (Codex, OpenCode, OpenAI-compatible API), Remote host and client, safe update checks.</p><div class="btn-row">{link_btn("desktop-en.html", "Learn more", True, True)}{link_btn(REL["desktop"]["setup"], "Setup.exe", small=True)}</div></article>
+<article class="component-card"><div class="cc-top"><h3>FluxShell Relay</h3>{badge("Alpha")}</div><p class="meta">1.0.1 · self-hosted · source archive</p><p>Your own server for Sync 2.0 and Remote: scrypt accounts, TOTP MFA, closed registration, quotas, WebSocket device channel, opaque E2EE envelope queue, admin panel.</p><div class="btn-row">{link_btn("relay-en.html", "Learn more", True, True)}{link_btn(REL["relay"]["archive"], "Archive", small=True)}</div></article>
 </div>'''
             features = f'''<p class="eyebrow">FEATURES</p><h2>One toolkit for servers and remote computers</h2>
 <div class="grid grid-3">
@@ -270,7 +270,7 @@ def build_pages():
             updates = f'''<p class="eyebrow">UPDATES</p><h2>Safe updates and separate channels</h2>
 <div class="grid grid-2">
 {card("Android · FluxUpdater", "The app reads the HTTPS manifest <code>app-update.json</code> (schema 1, backward compatible), verifies size, SHA-256, version and APK signing certificate, and installs only after user confirmation. Alpha and Stable channels are separated; F-Droid builds disable self-update.", "↻")}
-{card("Windows · FluxShell Desktop 0.1.0-alpha.8.4+", "Settings → Updates: Alpha/Stable channel selection, HTTPS-only manifest check from the official origin without redirects, strict manifest and SHA-256 verification of the downloaded installer, startup notification. Nothing installs automatically — user action only.", "↻")}
+{card("Windows · FluxShell Desktop 0.1.0-alpha.8.7+", "Settings → Updates: Alpha/Stable channel selection, HTTPS-only manifest check from the official origin without redirects, strict manifest and SHA-256 verification of the downloaded installer, startup notification. Nothing installs automatically — user action only.", "↻")}
 </div>'''
             shots = f'''<p class="eyebrow">INTERFACE</p><h2>Real FluxShell Desktop screens</h2>
 <p class="lead-sm">Captured on an isolated test profile with no personal data. The QR code and pairing codes on the Devices screen belong to a temporary test key.</p>
@@ -283,8 +283,8 @@ def build_pages():
 <p class="note">Android UI screenshots from a physical device are not available yet; the app is verified by build and standalone tests.</p>'''
             limits = f'''<div class="notice notice-warn"><h3>{e(t["known"])}</h3><ul>
 <li>All builds are <strong>Alpha</strong>; bugs and incompatibilities are possible. Back up important data first.</li>
-<li><strong>A live Android session via Relay is not yet confirmed</strong>: no physical Android device is available; verified are unit tests, protocol-level public HTTPS/WSS (login, device registration, WSS auth → hello) and LAN integration.</li>
-<li>Android Remote UI, gestures and manual confirmation in the modal dialog were not tested on a physical device.</li>
+<li><strong>Real physical-device checks (iQOO I2405, Android 15, QA build 4.5.5):</strong> Sync 2.0 Android↔Windows via public Relay (fingerprint trust, bidirectional profile apply) and FluxShell Remote Android→Windows via Relay (session confirmation, screen, terminal, monitoring, disconnect) — PASS. Windows→Windows Remote, live MFA/invites/quota limits and Relay backup restore were not tested.</li>
+<li>On a physical device Sync 2.0 and Remote over Relay were tested in QA build 4.5.5; Windows→Windows Remote and parts of Android UI were not tested.</li>
 <li>Relay Docker Compose/Caddy/HTTPS was not run in the development environment; Node loopback tests and protocol-level public HTTPS/WSS were verified.</li>
 <li>The Stable channel has no release yet. The Windows installer has no Authenticode signature — verify SHA-256. No independent security audit yet.</li>
 </ul></div>'''
@@ -295,8 +295,8 @@ def build_pages():
         if ru:
             body = hero("FLUXSHELL ANDROID", 'FluxShell для <em>Android</em>',
                 "Терминал на базе Termux, SSH/SFTP, tmux, ProxyJump, Flux AI в SSH-сессии, Sync 2.0 E2EE, клиент FluxShell Remote и встроенное руководство.",
-                link_btn(REL["android"]["apk"], "Скачать APK 0.1.0-alpha.4.5.4", True) + link_btn(REL["android"]["page"], "Релиз на GitHub") + link_btn(REL["android"]["sums"], "SHA256SUMS"),
-                badge("Alpha · versionCode 29", "alpha") + badge("ARM64 · Signed APK", "ok") + badge("F-Droid compatible", "ok"))
+                link_btn(REL["android"]["apk"], "Скачать APK 0.1.0-alpha.4.5.5", True) + link_btn(REL["android"]["page"], "Релиз на GitHub") + link_btn(REL["android"]["sums"], "SHA256SUMS"),
+                badge("Alpha · versionCode 30", "alpha") + badge("ARM64 · Signed APK", "ok") + badge("F-Droid compatible", "ok"))
             body += section(f'''<div class="grid grid-2">
 {card("Терминал и рабочее пространство", "Локальный терминал (Termux-оболочка), вкладки, поиск, настройка шрифта, кнопки специальных клавиш, встроенная справка.", "&gt;_")}
 {card("SSH, SFTP, tmux, ProxyJump", "Профили и группы, ключи/пароли/SSH Agent, проверка ключа сервера, постоянные tmux-сессии, jump-хосты, файловый менеджер SFTP.", "⇄")}
@@ -306,19 +306,19 @@ def build_pages():
 {card("Диагностика Remote без секретов", "Локальный журнал: порты, транспорт, операции, решения и коды ошибок. Без паролей, ключей, содержимого экрана, файлов и буфера обмена.", "⛨")}
 </div>''')
             body += section(f'''<p class="eyebrow">УСТАНОВКА</p><h2>Установка и проверка APK</h2>
-<div class="grid grid-2"><div class="panel"><h3>1. Скачайте подписанный APK</h3><p>Файл <code>FluxShell-0.1.0-alpha.4.5.4-arm64.apk</code> (ARM64, <code>com.fluxshell</code>, versionCode 29, 41.5 MiB) — только из официального релиза.</p><div class="btn-row">{link_btn(REL["android"]["apk"], "Скачать APK", True, True)}{link_btn(REL["android"]["page"], "Страница релиза", small=True)}</div></div>
+<div class="grid grid-2"><div class="panel"><h3>1. Скачайте подписанный APK</h3><p>Файл <code>FluxShell-0.1.0-alpha.4.5.5-arm64.apk</code> (ARM64, <code>com.fluxshell</code>, versionCode 30, 41.5 MiB) — только из официального релиза.</p><div class="btn-row">{link_btn(REL["android"]["apk"], "Скачать APK", True, True)}{link_btn(REL["android"]["page"], "Страница релиза", small=True)}</div></div>
 <div class="panel"><h3>2. Проверьте SHA-256</h3><p>Сверьте контрольную сумму с <code>SHA256SUMS.txt</code> и страницей релиза. Подпись — существующий сертификат FluxShell (<code>CN=FluxShell, O=FluxShell</code>), схемы v1/v2/v3.</p><p class="hash"><code>{REL["android"]["sha"]}</code></p></div>
-<div class="panel"><h3>3. Установите</h3><p>Разрешите установку из выбранного источника и установите APK. Обновление поверх предыдущих версий с тем же сертификатом сохраняет данные (versionCode 29 &gt; 28).</p></div>
+<div class="panel"><h3>3. Установите</h3><p>Разрешите установку из выбранного источника и установите APK. Обновление поверх предыдущих версий с тем же сертификатом сохраняет данные (versionCode 30 &gt; 29).</p></div>
 <div class="panel"><h3>4. Автообновления и F-Droid</h3><p>Встроенный <code>FluxUpdater</code> читает HTTPS-манифест <code>app-update.json</code> (канал Alpha; Stable пока не выпущен), проверяет SHA-256, версию, пакет и сертификат и предлагает установку только после подтверждения. В F-Droid-сборке (<code>-PfluxshellFdroid=true</code>) self-update отключён. Инструкция F-Droid: <a href="{APP}/blob/main/docs/fdroid/README.md">docs/fdroid/README.md</a>.</p></div></div>''', "section-alt")
             body += section(f'''<div class="notice notice-warn"><h3>Известные ограничения Android</h3><ul>
-<li><strong>Живой сеанс Android через Relay не подтверждён</strong>; физического устройства в среде сборки нет — UI, жесты и ручное подтверждение Remote на устройстве не проверялись.</li>
-<li>Проверено: сборка APK 4.5.4, подпись существующим сертификатом, unit-тесты <code>FluxRelayUrlTest</code> (4/4), LAN-интеграция Remote и публичный HTTPS/WSS на уровне протокола.</li>
+<li><strong>Реальные проверки на физическом Android (iQOO I2405, Android 15, QA-сборка 4.5.5):</strong> Sync 2.0 Android↔Windows через публичный Relay (доверие по отпечатку, двустороннее применение профилей) и FluxShell Remote Android→Windows через Relay (подтверждение сеанса, экран, терминал, мониторинг, отключение) — PASS. Не проверялись Windows→Windows Remote, live MFA/приглашения/лимиты и восстановление бэкапа Relay.</li>
+<li>Проверено: сборка и подпись APK 4.5.5 существующим сертификатом, unit-тесты <code>FluxRelayUrlTest</code> (4/4), реальные Sync 2.0 и Remote через Relay на физическом устройстве, публичный HTTPS/WSS.</li>
 <li>Android как управляемый хост Remote и unattended-доступ отсутствуют. Независимый аудит безопасности не проводился.</li></ul></div>''')
         else:
             body = hero("FLUXSHELL ANDROID", 'FluxShell for <em>Android</em>',
                 "Termux-based terminal, SSH/SFTP, tmux, ProxyJump, Flux AI inside the SSH session, E2EE Sync 2.0, FluxShell Remote client and a built-in guide.",
-                link_btn(REL["android"]["apk"], "Download APK 0.1.0-alpha.4.5.4", True) + link_btn(REL["android"]["page"], "GitHub release") + link_btn(REL["android"]["sums"], "SHA256SUMS"),
-                badge("Alpha · versionCode 29", "alpha") + badge("ARM64 · Signed APK", "ok") + badge("F-Droid compatible", "ok"))
+                link_btn(REL["android"]["apk"], "Download APK 0.1.0-alpha.4.5.5", True) + link_btn(REL["android"]["page"], "GitHub release") + link_btn(REL["android"]["sums"], "SHA256SUMS"),
+                badge("Alpha · versionCode 30", "alpha") + badge("ARM64 · Signed APK", "ok") + badge("F-Droid compatible", "ok"))
             body += section(f'''<div class="grid grid-2">
 {card("Terminal & workspace", "Local terminal (Termux shell), tabs, search, font settings, extra-key row and built-in offline guide.", "&gt;_")}
 {card("SSH, SFTP, tmux, ProxyJump", "Profiles and groups, key/password/SSH Agent auth, host-key verification, persistent tmux sessions, jump hosts, SFTP file manager.", "⇄")}
@@ -328,13 +328,13 @@ def build_pages():
 {card("No-secrets Remote diagnostics", "Local log with ports, transport, operations, decisions and error codes only — never passwords, keys, screen/file or clipboard content.", "⛨")}
 </div>''')
             body += section(f'''<p class="eyebrow">INSTALLATION</p><h2>Install and verify the APK</h2>
-<div class="grid grid-2"><div class="panel"><h3>1. Download the signed APK</h3><p><code>FluxShell-0.1.0-alpha.4.5.4-arm64.apk</code> (ARM64, <code>com.fluxshell</code>, versionCode 29, 41.5 MiB) from the official release only.</p><div class="btn-row">{link_btn(REL["android"]["apk"], "Download APK", True, True)}{link_btn(REL["android"]["page"], "Release page", small=True)}</div></div>
+<div class="grid grid-2"><div class="panel"><h3>1. Download the signed APK</h3><p><code>FluxShell-0.1.0-alpha.4.5.5-arm64.apk</code> (ARM64, <code>com.fluxshell</code>, versionCode 30, 41.5 MiB) from the official release only.</p><div class="btn-row">{link_btn(REL["android"]["apk"], "Download APK", True, True)}{link_btn(REL["android"]["page"], "Release page", small=True)}</div></div>
 <div class="panel"><h3>2. Verify SHA-256</h3><p>Compare the checksum with <code>SHA256SUMS.txt</code> and the release page. Signed with the existing FluxShell certificate (<code>CN=FluxShell, O=FluxShell</code>), v1/v2/v3 schemes.</p><p class="hash"><code>{REL["android"]["sha"]}</code></p></div>
-<div class="panel"><h3>3. Install</h3><p>Allow installation from the chosen source and install the APK. Updating over previous versions with the same certificate keeps data (versionCode 29 &gt; 28).</p></div>
+<div class="panel"><h3>3. Install</h3><p>Allow installation from the chosen source and install the APK. Updating over previous versions with the same certificate keeps data (versionCode 30 &gt; 29).</p></div>
 <div class="panel"><h3>4. Auto-updates and F-Droid</h3><p>The built-in <code>FluxUpdater</code> reads the HTTPS manifest <code>app-update.json</code> (Alpha channel; Stable has no release yet), verifies SHA-256, version, package and certificate, and offers installation only after user confirmation. F-Droid builds (<code>-PfluxshellFdroid=true</code>) disable self-update. F-Droid notes: <a href="{APP}/blob/main/docs/fdroid/README.md">docs/fdroid/README.md</a>.</p></div></div>''', "section-alt")
             body += section(f'''<div class="notice notice-warn"><h3>Known Android limitations</h3><ul>
-<li><strong>A live Android session via Relay is not yet confirmed</strong>; no physical Android device is available in the build environment — UI, gestures and manual Remote confirmation on a device were not tested.</li>
-<li>Verified: APK 4.5.4 build, existing signing certificate, <code>FluxRelayUrlTest</code> unit tests (4/4), Remote LAN integration and protocol-level public HTTPS/WSS.</li>
+<li><strong>Real physical-device checks (iQOO I2405, Android 15, QA build 4.5.5):</strong> Sync 2.0 Android↔Windows via public Relay (fingerprint trust, bidirectional profile apply) and FluxShell Remote Android→Windows via Relay (session confirmation, screen, terminal, monitoring, disconnect) — PASS. Windows→Windows Remote, live MFA/invites/quota limits and Relay backup restore were not tested.</li>
+<li>Verified: APK 4.5.5 build and existing signing certificate, <code>FluxRelayUrlTest</code> unit tests (4/4), real Sync 2.0 and Remote over Relay on a physical device, public HTTPS/WSS.</li>
 <li>No Android-as-host Remote and no unattended access; no independent security audit yet.</li></ul></div>''')
         pages[f"android{sfx}.html"] = render(ru, f"android{sfx}.html", "FluxShell для Android" if ru else "FluxShell for Android", "Android terminal, SSH/SFTP, Sync 2.0 and Remote client", body, active="Android")
 
@@ -348,77 +348,77 @@ def build_pages():
         if ru:
             body = hero("FLUXSHELL DESKTOP", 'FluxShell Desktop для <em>Windows</em>',
                 "Нативное WPF-приложение (.NET 10, x64): терминал ConPTY, SSH/SFTP, Flux AI, Sync 2.0 E2EE, FluxShell Remote (хост и клиент), встроенное руководство и безопасная проверка обновлений.",
-                link_btn(REL["desktop"]["setup"], "Скачать Setup.exe 0.1.0-alpha.8.4", True) + link_btn(REL["desktop"]["page"], "Релиз на GitHub") + link_btn(REL["desktop"]["sums"], "SHA256SUMS"),
-                badge("Alpha · 0.1.0-alpha.8.4", "alpha") + badge("Windows 10/11 x64", "neutral") + badge("Self-contained", "ok"))
+                link_btn(REL["desktop"]["setup"], "Скачать Setup.exe 0.1.0-alpha.8.7", True) + link_btn(REL["desktop"]["page"], "Релиз на GitHub") + link_btn(REL["desktop"]["sums"], "SHA256SUMS"),
+                badge("Alpha · 0.1.0-alpha.8.7", "alpha") + badge("Windows 10/11 x64", "neutral") + badge("Self-contained", "ok"))
             body += section(f'''<div class="grid grid-2">
 {card("Терминал ConPTY", "PowerShell, CMD и WSL, вкладки, поиск, настройка шрифта и оболочки по умолчанию, UTF-8.", "&gt;_")}
 {card("SSH, SFTP, ProxyJump, tmux", "SSH-центр, ключи и агент, проверка ключа сервера, SFTP с очередью передач, редактор, мониторинг серверов.", "⇄")}
 {card("Flux AI", "Codex (локально или по SSH), OpenCode (ACP) и OpenAI-совместимый API. Пользователь указывает собственный ключ; ключ хранится в DPAPI и не синхронизируется.", "✦")}
 {card("Sync 2.0 · E2EE и Relay", "Двусторонняя синхронизация, конфликты и история, LAN/Cloud/Self-hosted/AUTO; Self-hosted Relay с нестандартным HTTPS-портом.", "⇄")}
 {card("FluxShell Remote", "Хост и клиент: рабочий стол, мышь/клавиатура, терминал, файлы, буфер обмена, мониторинг, процессы, питание; подтверждение каждого сеанса на ПК; диагностика без секретов.", "▣")}
-{card("Обновления 0.1.0-alpha.8.4+", "«Настройки → Обновления»: каналы Alpha/Stable, проверка HTTPS-манифеста, уведомление при запуске, скачивание и проверка SHA-256 только по действию пользователя, без автоустановки.", "↻", badge("Новое", "ok"))}
+{card("Обновления 0.1.0-alpha.8.7+", "«Настройки → Обновления»: каналы Alpha/Stable, проверка HTTPS-манифеста, уведомление при запуске, скачивание и проверка SHA-256 только по действию пользователя, без автоустановки.", "↻", badge("Новое", "ok"))}
 </div>''')
             body += section(f'''<p class="eyebrow">УСТАНОВКА</p><h2>Установка и обновление</h2>
 <div class="grid grid-2"><div class="panel"><h3>Требования</h3><p>Windows 10/11 x64. Установщик self-contained — .NET 10 отдельно не требуется. Установка поверх предыдущих версий сохраняет пользовательские данные.</p></div>
 <div class="panel"><h3>Проверка перед запуском</h3><p>Установщик Alpha не имеет Authenticode-подписи. Сверьте SHA-256 с <code>SHA256SUMS.txt</code> и страницей релиза.</p><p class="hash"><code>{REL["desktop"]["sha"]}</code></p><div class="btn-row">{link_btn(REL["desktop"]["setup"], "Скачать Setup.exe", True, True)}{link_btn(REL["desktop"]["sums"], "SHA256SUMS", small=True)}</div></div>
-<div class="panel"><h3>Автообновление</h3><p>В 0.1.0-alpha.8.4+: «Настройки → Обновления». Манифест загружается только по HTTPS с официального адреса, проверяются поля, официальный URL, размер и SHA-256. Установщик сохраняется в <code>%LOCALAPPDATA%\\FluxShell\\updates</code>; запуск — только по отдельной кнопке. Канал Stable пока пуст.</p></div>
-<div class="panel"><h3>Предыдущая версия</h3><p>0.1.0-alpha.8.3 (без встроенной проверки обновлений) сохранена в релизах.</p><div class="btn-row">{link_btn(REL["desktop"]["prev_page"], "Релиз 8.3", small=True)}{link_btn(REL["desktop"]["prev_setup"], "Setup.exe 8.3", small=True)}</div></div></div>
+<div class="panel"><h3>Автообновление</h3><p>В 0.1.0-alpha.8.7+: «Настройки → Обновления». Манифест загружается только по HTTPS с официального адреса, проверяются поля, официальный URL, размер и SHA-256. Установщик сохраняется в <code>%LOCALAPPDATA%\\FluxShell\\updates</code>; запуск — только по отдельной кнопке. Канал Stable пока пуст.</p></div>
+<div class="panel"><h3>Предыдущая версия</h3><p>0.1.0-alpha.8.6 сохранена в релизах.</p><div class="btn-row">{link_btn(REL["desktop"]["prev_page"], "Релиз 8.6", small=True)}{link_btn(REL["desktop"]["prev_setup"], "Setup.exe 8.6", small=True)}</div></div></div>
 <h3 class="subhead">Реальные экраны интерфейса</h3>{shots_html}''', "section-alt")
             body += section(f'''<div class="notice notice-warn"><h3>Известные ограничения Desktop</h3><ul>
 <li>Alpha-качество; независимый аудит и воспроизводимость установщика не проверялись.</li>
-<li>Живой сеанс Android через Relay не подтверждён; физическое Android-устройство отсутствует.</li>
+<li>Sync 2.0 и Remote Android→Windows через Relay проверены на физическом устройстве (QA 4.5.5); Windows→Windows Remote не проверялся.</li>
 <li>Живая загрузка обновления через UI не проверялась в интерактивном сеансе: проверены разбор манифеста, версии, правила URL/SHA-256 и сборка (178 PASS / 0 FAIL).</li></ul></div>''')
         else:
             body = hero("FLUXSHELL DESKTOP", 'FluxShell Desktop for <em>Windows</em>',
                 "Native WPF app (.NET 10, x64): ConPTY terminal, SSH/SFTP, Flux AI, E2EE Sync 2.0, FluxShell Remote (host and client), built-in guide and safe update checks.",
-                link_btn(REL["desktop"]["setup"], "Download Setup.exe 0.1.0-alpha.8.4", True) + link_btn(REL["desktop"]["page"], "GitHub release") + link_btn(REL["desktop"]["sums"], "SHA256SUMS"),
-                badge("Alpha · 0.1.0-alpha.8.4", "alpha") + badge("Windows 10/11 x64", "neutral") + badge("Self-contained", "ok"))
+                link_btn(REL["desktop"]["setup"], "Download Setup.exe 0.1.0-alpha.8.7", True) + link_btn(REL["desktop"]["page"], "GitHub release") + link_btn(REL["desktop"]["sums"], "SHA256SUMS"),
+                badge("Alpha · 0.1.0-alpha.8.7", "alpha") + badge("Windows 10/11 x64", "neutral") + badge("Self-contained", "ok"))
             body += section(f'''<div class="grid grid-2">
 {card("ConPTY terminal", "PowerShell, CMD and WSL, tabs, search, font and default shell settings, UTF-8.", "&gt;_")}
 {card("SSH, SFTP, ProxyJump, tmux", "SSH hub, keys and agent, host-key verification, SFTP transfer queue, editor, server monitoring.", "⇄")}
 {card("Flux AI", "Codex (local or over SSH), OpenCode (ACP) and OpenAI-compatible API. You provide your own key; it is protected with DPAPI and never synced.", "✦")}
 {card("Sync 2.0 · E2EE & Relay", "Two-way sync, conflicts and history, LAN/Cloud/Self-hosted/AUTO; Self-hosted Relay with non-standard HTTPS port.", "⇄")}
 {card("FluxShell Remote", "Host and client: desktop, mouse/keyboard, terminal, files, clipboard, monitoring, processes, power; every session requires confirmation on the PC; no-secrets diagnostics.", "▣")}
-{card("Updates 0.1.0-alpha.8.4+", "Settings → Updates: Alpha/Stable channels, HTTPS manifest check, startup notification, user-initiated download and SHA-256 verification, no automatic install.", "↻", badge("New", "ok"))}
+{card("Updates 0.1.0-alpha.8.7+", "Settings → Updates: Alpha/Stable channels, HTTPS manifest check, startup notification, user-initiated download and SHA-256 verification, no automatic install.", "↻", badge("New", "ok"))}
 </div>''')
             body += section(f'''<p class="eyebrow">INSTALLATION</p><h2>Install and update</h2>
 <div class="grid grid-2"><div class="panel"><h3>Requirements</h3><p>Windows 10/11 x64. The installer is self-contained — .NET 10 is not required separately. Installing over previous versions keeps user data.</p></div>
 <div class="panel"><h3>Verify before running</h3><p>The Alpha installer has no Authenticode signature. Compare SHA-256 with <code>SHA256SUMS.txt</code> and the release page.</p><p class="hash"><code>{REL["desktop"]["sha"]}</code></p><div class="btn-row">{link_btn(REL["desktop"]["setup"], "Download Setup.exe", True, True)}{link_btn(REL["desktop"]["sums"], "SHA256SUMS", small=True)}</div></div>
-<div class="panel"><h3>Auto-update</h3><p>In 0.1.0-alpha.8.4+: Settings → Updates. The manifest is fetched only over HTTPS from the official origin; fields, official URL, size and SHA-256 are validated. The installer is stored in <code>%LOCALAPPDATA%\\FluxShell\\updates</code> and launched only by a separate button. The Stable channel is empty for now.</p></div>
-<div class="panel"><h3>Previous version</h3><p>0.1.0-alpha.8.3 (without built-in update check) is preserved in releases.</p><div class="btn-row">{link_btn(REL["desktop"]["prev_page"], "Release 8.3", small=True)}{link_btn(REL["desktop"]["prev_setup"], "Setup.exe 8.3", small=True)}</div></div></div>
+<div class="panel"><h3>Auto-update</h3><p>In 0.1.0-alpha.8.7+: Settings → Updates. The manifest is fetched only over HTTPS from the official origin; fields, official URL, size and SHA-256 are validated. The installer is stored in <code>%LOCALAPPDATA%\\FluxShell\\updates</code> and launched only by a separate button. The Stable channel is empty for now.</p></div>
+<div class="panel"><h3>Previous version</h3><p>0.1.0-alpha.8.6 is preserved in releases.</p><div class="btn-row">{link_btn(REL["desktop"]["prev_page"], "Release 8.6", small=True)}{link_btn(REL["desktop"]["prev_setup"], "Setup.exe 8.6", small=True)}</div></div></div>
 <h3 class="subhead">Real interface screens</h3>{shots_html}''', "section-alt")
             body += section(f'''<div class="notice notice-warn"><h3>Known Desktop limitations</h3><ul>
 <li>Alpha quality; no independent audit or reproducible installer verification yet.</li>
-<li>A live Android session via Relay is not yet confirmed; no physical Android device is available.</li>
+<li>Sync 2.0 and Remote Android→Windows over Relay were tested on a physical device (QA 4.5.5); Windows→Windows Remote was not tested.</li>
 <li>The live UI update download flow was not exercised interactively: manifest parsing, version ordering, URL/SHA-256 rules and build are verified (178 PASS / 0 FAIL).</li></ul></div>''')
         pages[f"desktop{sfx}.html"] = render(ru, f"desktop{sfx}.html", "FluxShell Desktop" if not ru else "FluxShell Desktop для Windows", "Windows desktop terminal, SSH/SFTP, Sync 2.0, Remote and safe updates", body, active="Desktop")
 
         # ---------- RELAY ----------
         deploy_ru = '''<ol class="steps">
 <li><strong>Подготовьте VPS:</strong> Ubuntu 24.04, Docker Engine и Docker Compose v2, DNS A-запись домена на IP сервера.</li>
-<li><strong>Разместите исходники:</strong> скачайте архив <code>FluxShell-Relay-1.0.0-src.tar.gz</code> и распакуйте в <code>/opt/fluxshell-relay</code>.</li>
+<li><strong>Разместите исходники:</strong> скачайте архив <code>FluxShell-Relay-1.0.1-src.tar.gz</code> и распакуйте в <code>/opt/fluxshell-relay</code>.</li>
 <li><strong>Сгенерируйте конфигурацию:</strong> <code>node scripts/gen-secrets.mjs relay.example.com</code> — создаст <code>.env</code> (chmod 600) со случайным паролем администратора и <code>REGISTRATION_MODE=closed</code>. Секреты не коммитьте и не публикуйте.</li>
 <li><strong>Запустите:</strong> <code>docker compose up -d --build</code>. Сервисы: Relay (только внутренняя сеть) и Caddy с автоматическим HTTPS на портах 80/443 для домена из <code>RELAY_DOMAIN</code>.</li>
-<li><strong>Проверьте:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.0"}</code>. Админ-панель: <code>https://relay.example.com/admin/</code>.</li>
+<li><strong>Проверьте:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.1"}</code>. Админ-панель: <code>https://relay.example.com/admin/</code>.</li>
 <li><strong>Смените пароль администратора</strong> после первого входа (API <code>/api/v1/me/password</code>), создайте пользователей или приглашения в админке. Открытая регистрация не включается.</li>
 <li><strong>Reverse proxy / нестандартный порт:</strong> Relay можно публиковать через существующий Nginx на отдельном HTTPS-порту, не занимая 80/443 вторым прокси. Прокси должен передавать <code>X-Forwarded-For</code> равным <code>$remote_addr</code>; <code>TRUST_PROXY=1</code> допустим только за доверенным прокси. Админ-маршруты <code>/admin/</code> и <code>/api/admin/</code> рекомендуется ограничить localhost и открывать через SSH-туннель.</li>
 <li><strong>Бэкапы:</strong> <code>docker compose exec -T relay node scripts/backup.mjs /data /data/backups</code> (<code>VACUUM INTO</code>) по cron, копии — с шифрованием и правами 600. Логи контейнеров ограничены (json-file, ротация); журналы не содержат секретов.</li>
 </ol>'''
         deploy_en = '''<ol class="steps">
 <li><strong>Prepare a VPS:</strong> Ubuntu 24.04, Docker Engine and Docker Compose v2, a DNS A record for your domain pointing to the server IP.</li>
-<li><strong>Place sources:</strong> download <code>FluxShell-Relay-1.0.0-src.tar.gz</code> and unpack into <code>/opt/fluxshell-relay</code>.</li>
+<li><strong>Place sources:</strong> download <code>FluxShell-Relay-1.0.1-src.tar.gz</code> and unpack into <code>/opt/fluxshell-relay</code>.</li>
 <li><strong>Generate configuration:</strong> <code>node scripts/gen-secrets.mjs relay.example.com</code> creates <code>.env</code> (chmod 600) with a random admin password and <code>REGISTRATION_MODE=closed</code>. Never commit or publish secrets.</li>
 <li><strong>Start:</strong> <code>docker compose up -d --build</code>. Services: Relay (internal network only) and Caddy with automatic HTTPS on ports 80/443 for <code>RELAY_DOMAIN</code>.</li>
-<li><strong>Verify:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.0"}</code>. Admin UI: <code>https://relay.example.com/admin/</code>.</li>
+<li><strong>Verify:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.1"}</code>. Admin UI: <code>https://relay.example.com/admin/</code>.</li>
 <li><strong>Change the admin password</strong> after first sign-in (API <code>/api/v1/me/password</code>), create users or invites in the admin UI. Open registration stays disabled.</li>
 <li><strong>Reverse proxy / custom port:</strong> Relay can be published through an existing Nginx on a separate HTTPS port without taking 80/443 with a second proxy. The proxy must overwrite <code>X-Forwarded-For</code> with <code>$remote_addr</code>; set <code>TRUST_PROXY=1</code> only behind a trusted proxy. Restrict <code>/admin/</code> and <code>/api/admin/</code> to localhost and use an SSH tunnel.</li>
 <li><strong>Backups:</strong> run <code>docker compose exec -T relay node scripts/backup.mjs /data /data/backups</code> (<code>VACUUM INTO</code>) from cron and keep encrypted off-site copies (mode 600). Container logs are rotated (json-file) and contain no secrets.</li>
 </ol>'''
         if ru:
             body = hero("FLUXSHELL RELAY · SELF-HOSTED", 'Собственный <em>Relay</em> для Sync 2.0 и Remote',
-                "FluxShell Relay 1.0.0 — самостоятельный сервер на Node.js 24 и SQLite без npm-зависимостей: аккаунты, TOTP MFA, закрытая регистрация, лимиты, WebSocket-канал устройств и непрозрачная очередь E2EE-конвертов.",
-                link_btn(REL["relay"]["archive"], "Скачать архив исходников 1.0.0", True) + link_btn(REL["relay"]["page"], "Релиз на GitHub") + link_btn(REL["relay"]["sums"], "SHA256SUMS"),
-                badge("Alpha · 1.0.0", "alpha") + badge("GPL-3.0-only", "neutral") + badge("E2EE opaque mailbox", "ok"))
+                "FluxShell Relay 1.0.1 — самостоятельный сервер на Node.js 24 и SQLite без npm-зависимостей: аккаунты, TOTP MFA, закрытая регистрация, лимиты, WebSocket-канал устройств и непрозрачная очередь E2EE-конвертов.",
+                link_btn(REL["relay"]["archive"], "Скачать архив исходников 1.0.1", True) + link_btn(REL["relay"]["page"], "Релиз на GitHub") + link_btn(REL["relay"]["sums"], "SHA256SUMS"),
+                badge("Alpha · 1.0.1", "alpha") + badge("GPL-3.0-only", "neutral") + badge("E2EE opaque mailbox", "ok"))
             body += section(f'''<div class="grid grid-3">
 {card("Аккаунты и доступ", "Пароли scrypt, TOTP MFA, режимы open/invite/closed (по умолчанию closed), приглашения, защита от перебора, отзыв устройств и принудительное отключение.", "⛨")}
 {card("Маршрутизация устройств", "WebSocket-канал устройств (исходящие соединения, работает за NAT/CGNAT), непрозрачная очередь сообщений с TTL и подтверждением. Relay не имеет ключей расшифровки.", "⇄")}
@@ -426,12 +426,12 @@ def build_pages():
 </div>''', "section-alt")
             body += section(f'''<p class="eyebrow">РАЗВЁРТЫВАНИЕ НА VPS</p><h2>Пошаговая инструкция</h2><p class="lead-sm">Пример использует домен <code>relay.example.com</code> — замените его на свой. Конфигурация конкретного сервера, пароли и ключи не публикуются.</p>{deploy_ru}
 <div class="notice notice-info"><h3>Проверено и не проверено</h3><p>Проверено: Node-тесты на loopback, кросс-векторы Java↔Node и C#↔Node, публичный HTTPS/WSS на уровне протокола (health, закрытая регистрация, вход, регистрация устройства, WSS auth → hello). <strong>Не проверено:</strong> Docker Compose/Caddy/HTTPS в среде разработки (нет Docker), живой сеанс Android через Relay (нет физического устройства), независимый аудит.</p></div>''')
-            body += section(f'''<p class="eyebrow">КЛИЕНТЫ</p><h2>Подключение Android и Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>В «Сервере подключения» выберите режим <strong>Self-hosted</strong> (или AUTO) и укажите полный HTTPS-адрес, при необходимости с портом: <code>https://relay.example.com:24443</code>. Адрес сохраняется перед входом/регистрацией; пустой URL даёт понятную ошибку <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Каналы и совместимость</h3><p>Android 0.1.0-alpha.4.5.4 (versionCode 29) и Desktop 0.1.0-alpha.8.4 поддерживают нестандартный HTTPS-порт. Relay-аккаунт нужен только для интернет-режимов; LAN-синхронизация и LAN Remote работают без Relay.</p></div></div>''')
+            body += section(f'''<p class="eyebrow">КЛИЕНТЫ</p><h2>Подключение Android и Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>В «Сервере подключения» выберите режим <strong>Self-hosted</strong> (или AUTO) и укажите полный HTTPS-адрес, при необходимости с портом: <code>https://relay.example.com:24443</code>. Адрес сохраняется перед входом/регистрацией; пустой URL даёт понятную ошибку <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Каналы и совместимость</h3><p>Android 0.1.0-alpha.4.5.5 (versionCode 30) и Desktop 0.1.0-alpha.8.7 поддерживают нестандартный HTTPS-порт. Relay-аккаунт нужен только для интернет-режимов; LAN-синхронизация и LAN Remote работают без Relay.</p></div></div>''')
         else:
             body = hero("FLUXSHELL RELAY · SELF-HOSTED", 'Your own <em>Relay</em> for Sync 2.0 and Remote',
-                "FluxShell Relay 1.0.0 is a standalone Node.js 24 / SQLite server with zero npm dependencies: accounts, TOTP MFA, closed registration, quotas, a WebSocket device channel and an opaque E2EE envelope queue.",
-                link_btn(REL["relay"]["archive"], "Download source archive 1.0.0", True) + link_btn(REL["relay"]["page"], "GitHub release") + link_btn(REL["relay"]["sums"], "SHA256SUMS"),
-                badge("Alpha · 1.0.0", "alpha") + badge("GPL-3.0-only", "neutral") + badge("E2EE opaque mailbox", "ok"))
+                "FluxShell Relay 1.0.1 is a standalone Node.js 24 / SQLite server with zero npm dependencies: accounts, TOTP MFA, closed registration, quotas, a WebSocket device channel and an opaque E2EE envelope queue.",
+                link_btn(REL["relay"]["archive"], "Download source archive 1.0.1", True) + link_btn(REL["relay"]["page"], "GitHub release") + link_btn(REL["relay"]["sums"], "SHA256SUMS"),
+                badge("Alpha · 1.0.1", "alpha") + badge("GPL-3.0-only", "neutral") + badge("E2EE opaque mailbox", "ok"))
             body += section(f'''<div class="grid grid-3">
 {card("Accounts & access", "scrypt passwords, TOTP MFA, open/invite/closed modes (closed by default), invites, brute-force lockout, device revoke and forced disconnect.", "⛨")}
 {card("Device routing", "WebSocket device channel (outbound connections, works behind NAT/CGNAT), opaque mailbox with TTL and delivery acknowledgements. Relay holds no decryption keys.", "⇄")}
@@ -439,36 +439,36 @@ def build_pages():
 </div>''', "section-alt")
             body += section(f'''<p class="eyebrow">DEPLOY ON A VPS</p><h2>Step-by-step guide</h2><p class="lead-sm">The example uses <code>relay.example.com</code> — replace it with your domain. Any specific server configuration, passwords and keys are never published.</p>{deploy_en}
 <div class="notice notice-info"><h3>Verified and not verified</h3><p>Verified: Node loopback tests, Java↔Node and C#↔Node protocol vectors, protocol-level public HTTPS/WSS (health, closed registration, sign-in, device registration, WSS auth → hello). <strong>Not verified:</strong> Docker Compose/Caddy/HTTPS runtime in the development environment (no Docker), a live Android session via Relay (no physical device), independent security audit.</p></div>''')
-            body += section(f'''<p class="eyebrow">CLIENTS</p><h2>Connecting Android and Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>In Server connection choose <strong>Self-hosted</strong> (or AUTO) and enter the full HTTPS URL, including a non-standard port if needed: <code>https://relay.example.com:24443</code>. The URL is saved before sign-in/registration; an empty URL reports the clear error <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Channels & compatibility</h3><p>Android 0.1.0-alpha.4.5.4 (versionCode 29) and Desktop 0.1.0-alpha.8.4 support non-standard HTTPS ports. A Relay account is only needed for internet modes; LAN sync and LAN Remote work without Relay.</p></div></div>''')
-        pages[f"relay{sfx}.html"] = render(ru, f"relay{sfx}.html", "FluxShell Relay 1.0.0" if not ru else "FluxShell Relay 1.0.0 — self-hosted", "Self-hosted Relay: accounts, TOTP MFA, E2EE opaque mailbox, deployment guide", body, active="Relay")
+            body += section(f'''<p class="eyebrow">CLIENTS</p><h2>Connecting Android and Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>In Server connection choose <strong>Self-hosted</strong> (or AUTO) and enter the full HTTPS URL, including a non-standard port if needed: <code>https://relay.example.com:24443</code>. The URL is saved before sign-in/registration; an empty URL reports the clear error <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Channels & compatibility</h3><p>Android 0.1.0-alpha.4.5.5 (versionCode 30) and Desktop 0.1.0-alpha.8.7 support non-standard HTTPS ports. A Relay account is only needed for internet modes; LAN sync and LAN Remote work without Relay.</p></div></div>''')
+        pages[f"relay{sfx}.html"] = render(ru, f"relay{sfx}.html", "FluxShell Relay 1.0.1" if not ru else "FluxShell Relay 1.0.1 — self-hosted", "Self-hosted Relay: accounts, TOTP MFA, E2EE opaque mailbox, deployment guide", body, active="Relay")
 
         # ---------- DOWNLOAD ----------
         if ru:
             body = hero("СКАЧИВАНИЕ", 'Актуальные версии <em>FluxShell</em>',
                 "Подписанные артефакты публикуются в GitHub Releases репозитория FluxShell/fluxshell-releases. Все сборки — предварительные Alpha. Все кнопки ниже ведут на реальные опубликованные файлы.",
                 link_btn(RELEASES + "/releases", "Все релизы на GitHub") + link_btn(f"{APP}/releases", "Релизы исходников"),
-                badge("Android 0.1.0-alpha.4.5.4", "alpha") + badge("Windows 0.1.0-alpha.8.4", "alpha") + badge("Relay 1.0.0", "alpha"))
+                badge("Android 0.1.0-alpha.4.5.5", "alpha") + badge("Windows 0.1.0-alpha.8.7", "alpha") + badge("Relay 1.0.1", "alpha"))
             body += section(update_cards(True))
             body += section(f'''<p class="eyebrow">АВТООБНОВЛЕНИЯ</p><h2>Манифесты и каналы</h2>
-<div class="grid grid-2"><div class="panel"><h3>Android · FluxUpdater</h3><p>Совместимый endpoint: <code>{REPO_BASE}app-update.json</code> (channel <code>alpha</code>, versionCode 29). Явные каналы: <code>app-update-alpha.json</code>, <code>app-update-stable.json</code> (stable пока <code>available:false</code>). Индекс: <code>update-channels.json</code>. Проверяются размер, SHA-256, версия, пакет и сертификат подписи; установка — только с подтверждением. В F-Droid-сборке self-update отключён.</p></div>
-<div class="panel"><h3>Windows · Desktop</h3><p>Манифесты: <code>desktop-update-alpha.json</code>, <code>desktop-update-stable.json</code> (stable пока недоступен), индекс <code>update-channels.json</code>. Desktop 0.1.0-alpha.8.4+ проверяет обновления по HTTPS, сверяет SHA-256 и никогда не устанавливает обновления без вашего действия.</p></div></div>
+<div class="grid grid-2"><div class="panel"><h3>Android · FluxUpdater</h3><p>Совместимый endpoint: <code>{REPO_BASE}app-update.json</code> (channel <code>alpha</code>, versionCode 30). Явные каналы: <code>app-update-alpha.json</code>, <code>app-update-stable.json</code> (stable пока <code>available:false</code>). Индекс: <code>update-channels.json</code>. Проверяются размер, SHA-256, версия, пакет и сертификат подписи; установка — только с подтверждением. В F-Droid-сборке self-update отключён.</p></div>
+<div class="panel"><h3>Windows · Desktop</h3><p>Манифесты: <code>desktop-update-alpha.json</code>, <code>desktop-update-stable.json</code> (stable пока недоступен), индекс <code>update-channels.json</code>. Desktop 0.1.0-alpha.8.7+ проверяет обновления по HTTPS, сверяет SHA-256 и никогда не устанавливает обновления без вашего действия.</p></div></div>
 <p class="note">Схема манифестов: <a href="{APP}/blob/main/docs/UPDATE-MANIFESTS.md">docs/UPDATE-MANIFESTS.md</a>.</p>''', "section-alt")
             body += section(f'''<div class="notice notice-info"><h3>Проверка подлинности</h3><ul>
-<li><strong>Android APK:</strong> подписан существующим сертификатом FluxShell (SHA-256 <code>{REL["android"]["cert"]}</code>). Проверка: <code>apksigner verify --print-certs FluxShell-0.1.0-alpha.4.5.4-arm64.apk</code>.</li>
+<li><strong>Android APK:</strong> подписан существующим сертификатом FluxShell (SHA-256 <code>{REL["android"]["cert"]}</code>). Проверка: <code>apksigner verify --print-certs FluxShell-0.1.0-alpha.4.5.5-arm64.apk</code>.</li>
 <li><strong>Windows Setup.exe:</strong> alpha-установщики не имеют Authenticode; проверьте SHA-256 по <code>SHA256SUMS.txt</code> и странице релиза. Начиная с 8.4 приложение проверяет SHA-256 загружаемого обновления.</li>
 <li><strong>Relay:</strong> архив исходников без <code>.env</code>, баз данных и ключей; проверьте SHA-256 и соберите образ локально/в Docker.</li></ul></div>''')
         else:
             body = hero("DOWNLOAD", 'Latest <em>FluxShell</em> releases',
                 "Signed artifacts are published in GitHub Releases of FluxShell/fluxshell-releases. All builds are pre-release Alpha. Every button below points to a real published file.",
                 link_btn(RELEASES + "/releases", "All GitHub releases") + link_btn(f"{APP}/releases", "Source releases"),
-                badge("Android 0.1.0-alpha.4.5.4", "alpha") + badge("Windows 0.1.0-alpha.8.4", "alpha") + badge("Relay 1.0.0", "alpha"))
+                badge("Android 0.1.0-alpha.4.5.5", "alpha") + badge("Windows 0.1.0-alpha.8.7", "alpha") + badge("Relay 1.0.1", "alpha"))
             body += section(update_cards(False))
             body += section(f'''<p class="eyebrow">AUTO-UPDATES</p><h2>Manifests and channels</h2>
-<div class="grid grid-2"><div class="panel"><h3>Android · FluxUpdater</h3><p>Compatible endpoint: <code>{REPO_BASE}app-update.json</code> (channel <code>alpha</code>, versionCode 29). Explicit channels: <code>app-update-alpha.json</code>, <code>app-update-stable.json</code> (stable currently <code>available:false</code>). Index: <code>update-channels.json</code>. Size, SHA-256, version, package and signing certificate are verified; installation requires confirmation. F-Droid builds disable self-update.</p></div>
-<div class="panel"><h3>Windows · Desktop</h3><p>Manifests: <code>desktop-update-alpha.json</code>, <code>desktop-update-stable.json</code> (stable not available yet), index <code>update-channels.json</code>. Desktop 0.1.0-alpha.8.4+ checks updates over HTTPS, verifies SHA-256 and never installs without your action.</p></div></div>
+<div class="grid grid-2"><div class="panel"><h3>Android · FluxUpdater</h3><p>Compatible endpoint: <code>{REPO_BASE}app-update.json</code> (channel <code>alpha</code>, versionCode 30). Explicit channels: <code>app-update-alpha.json</code>, <code>app-update-stable.json</code> (stable currently <code>available:false</code>). Index: <code>update-channels.json</code>. Size, SHA-256, version, package and signing certificate are verified; installation requires confirmation. F-Droid builds disable self-update.</p></div>
+<div class="panel"><h3>Windows · Desktop</h3><p>Manifests: <code>desktop-update-alpha.json</code>, <code>desktop-update-stable.json</code> (stable not available yet), index <code>update-channels.json</code>. Desktop 0.1.0-alpha.8.7+ checks updates over HTTPS, verifies SHA-256 and never installs without your action.</p></div></div>
 <p class="note">Manifest schema: <a href="{APP}/blob/main/docs/UPDATE-MANIFESTS.md">docs/UPDATE-MANIFESTS.md</a>.</p>''', "section-alt")
             body += section(f'''<div class="notice notice-info"><h3>Authenticity checks</h3><ul>
-<li><strong>Android APK:</strong> signed with the existing FluxShell certificate (SHA-256 <code>{REL["android"]["cert"]}</code>). Verify: <code>apksigner verify --print-certs FluxShell-0.1.0-alpha.4.5.4-arm64.apk</code>.</li>
+<li><strong>Android APK:</strong> signed with the existing FluxShell certificate (SHA-256 <code>{REL["android"]["cert"]}</code>). Verify: <code>apksigner verify --print-certs FluxShell-0.1.0-alpha.4.5.5-arm64.apk</code>.</li>
 <li><strong>Windows Setup.exe:</strong> alpha installers are not Authenticode-signed; verify SHA-256 against <code>SHA256SUMS.txt</code> and the release page. Starting with 8.4 the app verifies SHA-256 of downloaded updates.</li>
 <li><strong>Relay:</strong> source archive without <code>.env</code>, databases or keys; verify SHA-256 and build the image locally/in Docker.</li></ul></div>''')
         pages[f"download{sfx}.html"] = render(ru, f"download{sfx}.html", "Скачать FluxShell" if ru else "Download FluxShell", "Download Android APK, Windows Setup and Relay source archive with SHA-256", body, active="Скачать" if ru else "Download")
@@ -479,8 +479,8 @@ def build_pages():
                 "Краткие инструкции по установке, настройке SSH/SFTP, Sync 2.0, Remote и самостоятельного Relay. Полная документация — в репозитории исходников.",
                 link_btn(f"{APP}/tree/main/docs", "Документация в GitHub") + link_btn(APP + "/blob/main/docs/USER-GUIDE.md", "Руководство пользователя") + link_btn(ISSUES, "Задать вопрос / Issues"))
             body += section(f'''<div class="grid grid-2">
-<div class="panel"><h3>Android: быстрый старт</h3><ol class="steps"><li>Скачайте и установите подписанный APK 0.1.0-alpha.4.5.4 из <a href="download.html">раздела загрузки</a>.</li><li>Откройте SSH-центр, создайте профиль (хост, порт, пользователь, ключ/пароль/SSH Agent), при необходимости включите ProxyJump и tmux.</li><li>Для синхронизации: «Устройства» → привязка по QR/коду → сверьте SAS на обоих устройствах → выберите категории.</li><li>Для Self-hosted Relay: «Сервер подключения» → Self-hosted/AUTO → полный HTTPS-адрес (можно с портом) → «Войти».</li><li>Для Remote: на Windows включите удалённое управление и выдайте разрешения устройству; каждый сеанс подтверждается на ПК.</li></ol></div>
-<div class="panel"><h3>Windows: быстрый старт</h3><ol class="steps"><li>Скачайте <code>FluxShell-0.1.0-alpha.8.4-Setup-x64.exe</code>, сверьте SHA-256 и установите.</li><li>Терминал: выберите PowerShell/CMD/WSL; при необходимости SSH/SFTP и tmux-сессии.</li><li>Flux AI: настройте Codex/OpenCode или OpenAI-совместимый API с собственным ключом (DPAPI).</li><li>Sync 2.0/Remote: «Устройства» и «Сервер подключения» — LAN или Relay; подтвердите SAS и разрешения.</li><li>Обновления: «Настройки → Обновления», канал Alpha/Stable, скачивание и проверка SHA-256 по вашему действию.</li></ol></div>
+<div class="panel"><h3>Android: быстрый старт</h3><ol class="steps"><li>Скачайте и установите подписанный APK 0.1.0-alpha.4.5.5 из <a href="download.html">раздела загрузки</a>.</li><li>Откройте SSH-центр, создайте профиль (хост, порт, пользователь, ключ/пароль/SSH Agent), при необходимости включите ProxyJump и tmux.</li><li>Для синхронизации: «Устройства» → привязка по QR/коду → сверьте SAS на обоих устройствах → выберите категории.</li><li>Для Self-hosted Relay: «Сервер подключения» → Self-hosted/AUTO → полный HTTPS-адрес (можно с портом) → «Войти».</li><li>Для Remote: на Windows включите удалённое управление и выдайте разрешения устройству; каждый сеанс подтверждается на ПК.</li></ol></div>
+<div class="panel"><h3>Windows: быстрый старт</h3><ol class="steps"><li>Скачайте <code>FluxShell-0.1.0-alpha.8.7-Setup-x64.exe</code>, сверьте SHA-256 и установите.</li><li>Терминал: выберите PowerShell/CMD/WSL; при необходимости SSH/SFTP и tmux-сессии.</li><li>Flux AI: настройте Codex/OpenCode или OpenAI-совместимый API с собственным ключом (DPAPI).</li><li>Sync 2.0/Remote: «Устройства» и «Сервер подключения» — LAN или Relay; подтвердите SAS и разрешения.</li><li>Обновления: «Настройки → Обновления», канал Alpha/Stable, скачивание и проверка SHA-256 по вашему действию.</li></ol></div>
 <div class="panel"><h3>SSH, SFTP, tmux, ProxyJump</h3><p>Профили поддерживают группы, избранное, KeepAlive, тайм-ауты, переподключение и постоянные tmux-сессии. SFTP-клиент: двухпанельный менеджер, очередь передач, отмена/повтор, редактор. ProxyJump настраивается цепочкой jump-хостов в профиле.</p></div>
 <div class="panel"><h3>Sync 2.0 · E2EE</h3><p>Категории: профили и метаданные ключей, настройки терминала/оформления, пароли SSH и парольные фразы (отдельное согласие). Приватные SSH-ключи и AI-ключи не передаются. Конфликты и массовые удаления требуют решения пользователя. Подробно: <a href="{APP}/blob/main/docs/SYNC-PROTOCOL-V2.md">SYNC-PROTOCOL-V2.md</a>.</p></div>
 <div class="panel"><h3>FluxShell Remote</h3><p>По умолчанию выключен. Включается на Windows; разрешения выдаются конкретному доверенному устройству. Транспорт: LAN (TLS 47824) или Relay (E2EE поверх WSS). Каждый сеанс требует подтверждения на ПК; индикатор и кнопка отключения всегда видимы. Unattended-доступ отсутствует.</p></div>
@@ -493,8 +493,8 @@ def build_pages():
                 "Short guides for installation, SSH/SFTP, Sync 2.0, Remote and a self-hosted Relay. Full documentation lives in the source repository.",
                 link_btn(f"{APP}/tree/main/docs", "Documentation on GitHub") + link_btn(APP + "/blob/main/docs/USER-GUIDE.md", "User guide") + link_btn(ISSUES, "Ask a question / Issues"))
             body += section(f'''<div class="grid grid-2">
-<div class="panel"><h3>Android: quick start</h3><ol class="steps"><li>Download and install the signed APK 0.1.0-alpha.4.5.4 from <a href="download-en.html">Downloads</a>.</li><li>Open the SSH hub, create a profile (host, port, user, key/password/SSH Agent), optionally enable ProxyJump and tmux.</li><li>To sync: Devices → pair by QR/code → compare SAS on both devices → choose categories.</li><li>Self-hosted Relay: Server connection → Self-hosted/AUTO → full HTTPS URL (port allowed) → Sign in.</li><li>Remote: enable remote control on Windows and grant permissions to the device; every session requires confirmation on the PC.</li></ol></div>
-<div class="panel"><h3>Windows: quick start</h3><ol class="steps"><li>Download <code>FluxShell-0.1.0-alpha.8.4-Setup-x64.exe</code>, verify SHA-256 and install.</li><li>Terminal: choose PowerShell/CMD/WSL; optionally configure SSH/SFTP and tmux sessions.</li><li>Flux AI: configure Codex/OpenCode or an OpenAI-compatible API with your own key (DPAPI).</li><li>Sync 2.0/Remote: Devices and Server connection — LAN or Relay; confirm SAS and permissions.</li><li>Updates: Settings → Updates, Alpha/Stable channel, user-initiated download and SHA-256 verification.</li></ol></div>
+<div class="panel"><h3>Android: quick start</h3><ol class="steps"><li>Download and install the signed APK 0.1.0-alpha.4.5.5 from <a href="download-en.html">Downloads</a>.</li><li>Open the SSH hub, create a profile (host, port, user, key/password/SSH Agent), optionally enable ProxyJump and tmux.</li><li>To sync: Devices → pair by QR/code → compare SAS on both devices → choose categories.</li><li>Self-hosted Relay: Server connection → Self-hosted/AUTO → full HTTPS URL (port allowed) → Sign in.</li><li>Remote: enable remote control on Windows and grant permissions to the device; every session requires confirmation on the PC.</li></ol></div>
+<div class="panel"><h3>Windows: quick start</h3><ol class="steps"><li>Download <code>FluxShell-0.1.0-alpha.8.7-Setup-x64.exe</code>, verify SHA-256 and install.</li><li>Terminal: choose PowerShell/CMD/WSL; optionally configure SSH/SFTP and tmux sessions.</li><li>Flux AI: configure Codex/OpenCode or an OpenAI-compatible API with your own key (DPAPI).</li><li>Sync 2.0/Remote: Devices and Server connection — LAN or Relay; confirm SAS and permissions.</li><li>Updates: Settings → Updates, Alpha/Stable channel, user-initiated download and SHA-256 verification.</li></ol></div>
 <div class="panel"><h3>SSH, SFTP, tmux, ProxyJump</h3><p>Profiles support groups, favorites, KeepAlive, timeouts, reconnect and persistent tmux sessions. SFTP client: dual-pane manager, transfer queue, cancel/retry, editor. ProxyJump is configured as a chain of jump hosts in the profile.</p></div>
 <div class="panel"><h3>Sync 2.0 · E2EE</h3><p>Categories: profiles and key metadata, terminal/appearance settings, SSH passwords and key passphrases (separate consent). Private SSH keys and AI keys are never transferred. Conflicts and mass deletions require user decisions. Details: <a href="{APP}/blob/main/docs/SYNC-PROTOCOL-V2.md">SYNC-PROTOCOL-V2.md</a>.</p></div>
 <div class="panel"><h3>FluxShell Remote</h3><p>Off by default. Enabled on Windows; permissions are granted per trusted device. Transport: LAN (TLS 47824) or Relay (E2EE over WSS). Every session requires confirmation on the PC; the indicator and disconnect button are always visible. Unattended access is not available.</p></div>
@@ -507,12 +507,15 @@ def build_pages():
         # ---------- CHANGELOG ----------
         if ru:
             entries = [
+                ("Desktop 0.1.0-alpha.8.7", "2026-12-20", "Исправлено создание нового SSH-профиля (ProxyJump при existing == null), Relay too_many_connections/admin_disconnect/ожидание hello. Реальные Sync 2.0 и Remote через Relay — PASS.", "desktop-v0.1.0-alpha.8.7"),
+                ("Android 0.1.0-alpha.4.5.5", "2026-12-20", "Relay: обработка too_many_connections/auth_failed, автопереподключение при admin_disconnect, ожидание WSS hello 12 с. Реальные Sync 2.0 и Remote через Relay на физическом устройстве — PASS.", "v0.1.0-alpha.4.5.5"),
                 ("Desktop 0.1.0-alpha.8.4", "2026-12-20", "Безопасная проверка обновлений: каналы Alpha/Stable, HTTPS-манифест без редиректов, SHA-256 установщика, уведомление при запуске, без автоустановки. 178 PASS / 0 FAIL.", "desktop-v0.1.0-alpha.8.4"),
-                ("Android 0.1.0-alpha.4.5.4", "2026-12-20", "Исправлена ошибка https_required при входе в Self-hosted Relay: URL сохраняется перед входом, пустой URL → relay_not_configured, нестандартный HTTPS-порт, сброс старых credentials при смене URL. versionCode 29; подписан существующим сертификатом. FluxRelayUrlTest 4/4 PASS.", "v0.1.0-alpha.4.5.4"),
+                ("Android 0.1.0-alpha.4.5.4", "2026-12-20", "Исправлена ошибка https_required при входе в Self-hosted Relay: URL сохраняется перед входом, пустой URL → relay_not_configured, нестандартный HTTPS-порт, сброс старых credentials при смене URL. versionCode 30; подписан существующим сертификатом. FluxRelayUrlTest 4/4 PASS.", "v0.1.0-alpha.4.5.4"),
                 ("Desktop 0.1.0-alpha.8.3", "2026-12-19", "Сохранение введённого адреса Relay перед действиями; унификация поведения с Android; 164 PASS.", "desktop-v0.1.0-alpha.8.3"),
                 ("Android 0.1.0-alpha.4.5.3", "2026-12-19", "Исправлено «unknown_operation» в Remote: отдельный порт Remote 47824 (sync 47823 не изменён). Диагностика Remote без секретов, понятные ошибки.", None),
                 ("Desktop 0.1.0-alpha.8.2", "2026-12-19", "Remote-хост сообщает remotePort 47824 при привязке; диагностика Remote; IRemoteHostShell и изолированный интеграционный хост.", None),
                 ("Relay 1.0.0", "2026-12-19", "Первый выпуск самостоятельного FluxShell Relay: аккаунты scrypt, TOTP MFA, лимиты, WebSocket-канал устройств, непрозрачная очередь E2EE-конвертов, админ-панель, healthcheck, бэкапы, Docker Compose + Caddy.", "relay-v1.0.0"),
+                ("Relay 1.0.1", "2026-12-20", "Исправлена утечка WSS-соединений (hub.online): закрытые сокеты не удалялись, что приводило к too_many_connections и relay_offline. 14/14 тестов.", "relay-v1.0.1"),
                 ("Desktop 0.1.0-alpha.8.1 / Android 4.5.2", "2026-12-19", "Исправление привязки Android↔Windows (pid, подтверждение, SAS, понятные ошибки), новый интерфейс привязки, встроенное руководство «Помощь» (28 статей RU/EN).", None),
                 ("Android 0.1.0-alpha.4.5.1 / Desktop 0.1.0-alpha.8.0", "2026-12-19", "Sync 2.0 E2EE и FluxShell Remote: рабочий стол, жесты, терминал, файлы, мониторинг, процессы, питание; Relay 1.0.0.", None),
             ]
@@ -523,12 +526,15 @@ def build_pages():
             body += section(rows)
         else:
             entries = [
+                ("Desktop 0.1.0-alpha.8.7", "2026-12-20", "Fixed new SSH profile creation (ProxyJump when existing == null), Relay too_many_connections/admin_disconnect/wait for hello. Real Sync 2.0 and Remote over Relay — PASS.", "desktop-v0.1.0-alpha.8.7"),
+                ("Android 0.1.0-alpha.4.5.5", "2026-12-20", "Relay: handle too_many_connections/auth_failed, reconnect after admin_disconnect, wait up to 12s for WSS hello. Real Sync 2.0 and Remote over Relay on a physical device — PASS.", "v0.1.0-alpha.4.5.5"),
                 ("Desktop 0.1.0-alpha.8.4", "2026-12-20", "Safe update checks: Alpha/Stable channels, HTTPS manifest without redirects, installer SHA-256, startup notification, no automatic install. 178 PASS / 0 FAIL.", "desktop-v0.1.0-alpha.8.4"),
-                ("Android 0.1.0-alpha.4.5.4", "2026-12-20", "Fixed https_required on Self-hosted Relay sign-in: URL is saved before sign-in, empty URL → relay_not_configured, non-standard HTTPS port, old credentials reset on URL change. versionCode 29; signed with the existing certificate. FluxRelayUrlTest 4/4 PASS.", "v0.1.0-alpha.4.5.4"),
+                ("Android 0.1.0-alpha.4.5.4", "2026-12-20", "Fixed https_required on Self-hosted Relay sign-in: URL is saved before sign-in, empty URL → relay_not_configured, non-standard HTTPS port, old credentials reset on URL change. versionCode 30; signed with the existing certificate. FluxRelayUrlTest 4/4 PASS.", "v0.1.0-alpha.4.5.4"),
                 ("Desktop 0.1.0-alpha.8.3", "2026-12-19", "Typed Relay URL is saved before actions; unified behavior with Android; 164 PASS.", "desktop-v0.1.0-alpha.8.3"),
                 ("Android 0.1.0-alpha.4.5.3", "2026-12-19", "Fixed Remote unknown_operation: dedicated Remote port 47824 (sync 47823 unchanged). No-secrets Remote diagnostics, clear errors.", None),
                 ("Desktop 0.1.0-alpha.8.2", "2026-12-19", "Remote host advertises remotePort 47824 during pairing; Remote diagnostics; IRemoteHostShell and isolated integration host.", None),
                 ("Relay 1.0.0", "2026-12-19", "First release of standalone FluxShell Relay: scrypt accounts, TOTP MFA, quotas, WebSocket device channel, opaque E2EE envelope queue, admin UI, healthcheck, backups, Docker Compose + Caddy.", "relay-v1.0.0"),
+                ("Relay 1.0.1", "2026-12-20", "Fixed WSS connection leak (hub.online): closed sockets were never removed, causing too_many_connections and relay_offline. 14/14 tests.", "relay-v1.0.1"),
                 ("Desktop 0.1.0-alpha.8.1 / Android 4.5.2", "2026-12-19", "Android↔Windows pairing fixes (pid, confirmation wait, SAS, clear errors), new pairing UI, built-in offline Help guide (28 articles RU/EN).", None),
                 ("Android 0.1.0-alpha.4.5.1 / Desktop 0.1.0-alpha.8.0", "2026-12-19", "Sync 2.0 E2EE and FluxShell Remote: desktop, gestures, terminal, files, monitoring, processes, power; Relay 1.0.0.", None),
             ]
@@ -543,28 +549,28 @@ def build_pages():
         if ru:
             faq = [
                 ("Что такое FluxShell?", "FluxShell — терминал, SSH/SFTP-клиент, рабочее пространство разработчика и средство удалённого управления для Android и Windows, основанное на Termux (GPL-3.0-only). Без рекламы, обязательной регистрации и платных подписок."),
-                ("Какие версии актуальны?", "Android 0.1.0-alpha.4.5.4 (versionCode 29), FluxShell Desktop 0.1.0-alpha.8.4 (Windows x64; предыдущая 8.3 также доступна), FluxShell Relay 1.0.0. Все сборки — предварительные Alpha."),
+                ("Какие версии актуальны?", "Android 0.1.0-alpha.4.5.5 (versionCode 30), FluxShell Desktop 0.1.0-alpha.8.7 (Windows x64; предыдущая 8.3 также доступна), FluxShell Relay 1.0.1. Все сборки — предварительные Alpha."),
                 ("Нужна ли регистрация?", "Нет для локального терминала, LAN-синхронизации и LAN Remote. Аккаунт Relay нужен только для интернет-режимов (Cloud или self-hosted Relay)."),
                 ("Как работает автообновление Android?", "Встроенный FluxUpdater читает HTTPS-манифест app-update.json (schema 1, обратная совместимость), проверяет SHA-256, версию, пакет и сертификат подписи APK и предлагает установку только после подтверждения. Каналы Alpha и Stable разделены; stable пока не выпущен. В F-Droid-сборке self-update отключён."),
-                ("Как работает автообновление Windows?", "В FluxShell Desktop 0.1.0-alpha.8.4+ откройте «Настройки → Обновления», выберите канал Alpha или Stable. Манифест загружается только по HTTPS с официального адреса без редиректов; установщик скачивается только по кнопке, сохраняется в %LOCALAPPDATA%\\FluxShell\\updates и проверяется по SHA-256. Автоматической установки нет."),
+                ("Как работает автообновление Windows?", "В FluxShell Desktop 0.1.0-alpha.8.7+ откройте «Настройки → Обновления», выберите канал Alpha или Stable. Манифест загружается только по HTTPS с официального адреса без редиректов; установщик скачивается только по кнопке, сохраняется в %LOCALAPPDATA%\\FluxShell\\updates и проверяется по SHA-256. Автоматической установки нет."),
                 ("Установщик Windows не подписан — это безопасно?", "Alpha-установщики не имеют Authenticode-подписи. Всегда сверяйте SHA-256 файла с SHA256SUMS.txt и страницей релиза. Начиная с 8.4 приложение проверяет SHA-256 загружаемого обновления и показывает наличие подписи. Независимый аудит не проводился."),
-                ("Можно ли использовать свой Relay с нестандартным HTTPS-портом?", "Да. В клиентах выберите Self-hosted (или AUTO) и укажите полный URL, например https://relay.example.com:24443. Android 0.1.0-alpha.4.5.4 и Desktop 0.1.0-alpha.8.4 сохраняют адрес с портом; при смене адреса старые Relay-сессии сбрасываются."),
+                ("Можно ли использовать свой Relay с нестандартным HTTPS-портом?", "Да. В клиентах выберите Self-hosted (или AUTO) и укажите полный URL, например https://relay.example.com:24443. Android 0.1.0-alpha.4.5.5 и Desktop 0.1.0-alpha.8.7 сохраняют адрес с портом; при смене адреса старые Relay-сессии сбрасываются."),
                 ("Почему ошибка relay_not_configured / https_required?", "relay_not_configured означает, что не выбран режим Self-hosted/AUTO или не указан HTTPS-адрес Relay. https_required остаётся для внешних не-HTTPS адресов. В Android 4.5.4 исправлена ошибка, когда вход выполнялся с несохранённым пустым URL."),
-                ("Живой сеанс Android через Relay подтверждён?", "Пока нет: физического Android-устройства в среде разработки нет. Проверены unit-тесты, протокольный публичный HTTPS/WSS (вход, регистрация устройства, WSS auth → hello), LAN-интеграция Remote и сборка APK. Считайте это экспериментальным до проверки на устройстве."),
+                ("Живой сеанс Android через Relay подтверждён?", "Да, в изолированной QA-сборке 4.5.5 на физическом устройстве iQOO I2405 проверены Sync 2.0 Android↔Windows (двустороннее применение профилей) и Remote Android→Windows через публичный Relay. Windows→Windows Remote, live MFA/приглашения/лимиты и часть разделов Android UI пока не проверялись."),
                 ("Безопасны ли Sync 2.0 и Remote?", "Sync 2.0 и Remote используют E2EE v2 (ECDSA P-256, ECDH + HKDF-SHA256, AES-256-GCM), ключи устройства защищены DPAPI/Android Keystore, привязка подтверждается SAS, каждый Remote-сеанс требует подтверждения на ПК. Relay видит только непрозрачные конверты и метаданные. Подробности — в разделе «Безопасность»."),
                 ("Где исходники, документация и сообщения об ошибках?", "Исходники: github.com/FluxShell/fluxshell-app. Документация: папка docs и раздел «Установка». Ошибки и предложения: GitHub Issues. Релизы: github.com/FluxShell/fluxshell-releases/releases."),
             ]
         else:
             faq = [
                 ("What is FluxShell?", "FluxShell is a terminal, SSH/SFTP client, developer workspace and remote control tool for Android and Windows based on Termux (GPL-3.0-only), with no ads, mandatory registration or paid subscriptions."),
-                ("What are the current versions?", "Android 0.1.0-alpha.4.5.4 (versionCode 29), FluxShell Desktop 0.1.0-alpha.8.4 (Windows x64; previous 8.3 is also available), FluxShell Relay 1.0.0. All builds are pre-release Alpha."),
+                ("What are the current versions?", "Android 0.1.0-alpha.4.5.5 (versionCode 30), FluxShell Desktop 0.1.0-alpha.8.7 (Windows x64; previous 8.3 is also available), FluxShell Relay 1.0.1. All builds are pre-release Alpha."),
                 ("Is registration required?", "No for the local terminal, LAN sync and LAN Remote. A Relay account is only needed for internet modes (Cloud or a self-hosted Relay)."),
                 ("How do Android auto-updates work?", "The built-in FluxUpdater reads the HTTPS manifest app-update.json (schema 1, backward compatible), verifies SHA-256, version, package and APK signing certificate, and offers installation only after confirmation. Alpha and Stable channels are separated; Stable has no release yet. F-Droid builds disable self-update."),
-                ("How do Windows auto-updates work?", "In FluxShell Desktop 0.1.0-alpha.8.4+ open Settings → Updates and select Alpha or Stable. The manifest is fetched only over HTTPS from the official origin without redirects; the installer is downloaded only by button click, stored in %LOCALAPPDATA%\\FluxShell\\updates and verified by SHA-256. There is no automatic installation."),
+                ("How do Windows auto-updates work?", "In FluxShell Desktop 0.1.0-alpha.8.7+ open Settings → Updates and select Alpha or Stable. The manifest is fetched only over HTTPS from the official origin without redirects; the installer is downloaded only by button click, stored in %LOCALAPPDATA%\\FluxShell\\updates and verified by SHA-256. There is no automatic installation."),
                 ("The Windows installer is unsigned — is that safe?", "Alpha installers have no Authenticode signature. Always compare the file SHA-256 with SHA256SUMS.txt and the release page. Starting with 8.4 the app verifies the downloaded update SHA-256 and reports signature presence. No independent audit has been performed."),
-                ("Can I use my own Relay on a non-standard HTTPS port?", "Yes. Choose Self-hosted (or AUTO) in clients and enter the full URL, e.g. https://relay.example.com:24443. Android 0.1.0-alpha.4.5.4 and Desktop 0.1.0-alpha.8.4 preserve the URL and port; old Relay sessions are reset when the URL changes."),
+                ("Can I use my own Relay on a non-standard HTTPS port?", "Yes. Choose Self-hosted (or AUTO) in clients and enter the full URL, e.g. https://relay.example.com:24443. Android 0.1.0-alpha.4.5.5 and Desktop 0.1.0-alpha.8.7 preserve the URL and port; old Relay sessions are reset when the URL changes."),
                 ("Why relay_not_configured / https_required?", "relay_not_configured means Self-hosted/AUTO mode is not selected or the HTTPS Relay URL is missing. https_required remains for external non-HTTPS URLs. Android 4.5.4 fixed sign-in using an unsaved empty URL."),
-                ("Is a live Android session via Relay confirmed?", "Not yet: no physical Android device is available in the development environment. Verified are unit tests, protocol-level public HTTPS/WSS (login, device registration, WSS auth → hello), LAN Remote integration and the APK build. Treat it as experimental until tested on a device."),
+                ("Is a live Android session via Relay confirmed?", "Yes, in an isolated QA build 4.5.5 on a physical iQOO I2405 device: Sync 2.0 Android↔Windows (bidirectional profile apply) and Remote Android→Windows over public Relay were tested. Windows→Windows Remote, live MFA/invites/limits and parts of Android UI are not yet covered."),
                 ("Are Sync 2.0 and Remote secure?", "Sync 2.0 and Remote use E2EE v2 (ECDSA P-256, ECDH + HKDF-SHA256, AES-256-GCM); device keys are protected by DPAPI/Android Keystore, pairing requires SAS confirmation and every Remote session requires confirmation on the PC. Relay sees only opaque envelopes and metadata. See the Security section."),
                 ("Where are sources, docs and issue tracking?", "Sources: github.com/FluxShell/fluxshell-app. Documentation: the docs folder and the Install & setup section. Bugs and ideas: GitHub Issues. Releases: github.com/FluxShell/fluxshell-releases/releases."),
             ]

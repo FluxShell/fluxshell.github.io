@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FluxShell Relay 1.0.0 — FluxShell</title>
+<title>FluxShell Relay 1.0.1 — FluxShell</title>
 <meta name="description" content="Self-hosted Relay: accounts, TOTP MFA, E2EE opaque mailbox, deployment guide">
 <link rel="canonical" href="https://fluxshell.github.io/relay-en.html">
 <link rel="alternate" hreflang="en" href="https://fluxshell.github.io/relay-en.html">
 <link rel="alternate" hreflang="ru" href="https://fluxshell.github.io/relay.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
-<meta property="og:title" content="FluxShell Relay 1.0.0 — FluxShell">
+<meta property="og:title" content="FluxShell Relay 1.0.1 — FluxShell">
 <meta property="og:description" content="Self-hosted Relay: accounts, TOTP MFA, E2EE opaque mailbox, deployment guide">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fluxshell.github.io/relay-en.html">
@@ -27,24 +27,24 @@
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
-<p class="eyebrow">FLUXSHELL RELAY · SELF-HOSTED</p><h1>Your own <em>Relay</em> for Sync 2.0 and Remote</h1><p class="lead">FluxShell Relay 1.0.0 is a standalone Node.js 24 / SQLite server with zero npm dependencies: accounts, TOTP MFA, closed registration, quotas, a WebSocket device channel and an opaque E2EE envelope queue.</p>
-<div class="badges"><span class="badge badge-alpha">Alpha · 1.0.0</span><span class="badge badge-neutral">GPL-3.0-only</span><span class="badge badge-ok">E2EE opaque mailbox</span></div>
-<div class="btn-row"><a class="btn btn-primary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.0/FluxShell-Relay-1.0.0-src.tar.gz">Download source archive 1.0.0</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/relay-v1.0.0">GitHub release</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.0/SHA256SUMS.txt">SHA256SUMS</a></div>
+<p class="eyebrow">FLUXSHELL RELAY · SELF-HOSTED</p><h1>Your own <em>Relay</em> for Sync 2.0 and Remote</h1><p class="lead">FluxShell Relay 1.0.1 is a standalone Node.js 24 / SQLite server with zero npm dependencies: accounts, TOTP MFA, closed registration, quotas, a WebSocket device channel and an opaque E2EE envelope queue.</p>
+<div class="badges"><span class="badge badge-alpha">Alpha · 1.0.1</span><span class="badge badge-neutral">GPL-3.0-only</span><span class="badge badge-ok">E2EE opaque mailbox</span></div>
+<div class="btn-row"><a class="btn btn-primary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.1/FluxShell-Relay-1.0.1-src.tar.gz">Download source archive 1.0.1</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/tag/relay-v1.0.1">GitHub release</a><a class="btn btn-secondary" href="https://github.com/FluxShell/fluxshell-releases/releases/download/relay-v1.0.1/SHA256SUMS.txt">SHA256SUMS</a></div>
 </div></section><section class="section section-alt"><div class="wrap"><div class="grid grid-3">
 <article class="card"><div class="card-icon">⛨</div><h3>Accounts & access</h3><p>scrypt passwords, TOTP MFA, open/invite/closed modes (closed by default), invites, brute-force lockout, device revoke and forced disconnect.</p></article>
 <article class="card"><div class="card-icon">⇄</div><h3>Device routing</h3><p>WebSocket device channel (outbound connections, works behind NAT/CGNAT), opaque mailbox with TTL and delivery acknowledgements. Relay holds no decryption keys.</p></article>
 <article class="card"><div class="card-icon">↻</div><h3>Quotas & operations</h3><p>Device, connection, traffic, size and message limits; admin UI/API, <code>/healthz</code>, <code>VACUUM INTO</code> backups, Dockerfile/Compose/Caddy, non-root container.</p></article>
 </div></div></section><section class="section "><div class="wrap"><p class="eyebrow">DEPLOY ON A VPS</p><h2>Step-by-step guide</h2><p class="lead-sm">The example uses <code>relay.example.com</code> — replace it with your domain. Any specific server configuration, passwords and keys are never published.</p><ol class="steps">
 <li><strong>Prepare a VPS:</strong> Ubuntu 24.04, Docker Engine and Docker Compose v2, a DNS A record for your domain pointing to the server IP.</li>
-<li><strong>Place sources:</strong> download <code>FluxShell-Relay-1.0.0-src.tar.gz</code> and unpack into <code>/opt/fluxshell-relay</code>.</li>
+<li><strong>Place sources:</strong> download <code>FluxShell-Relay-1.0.1-src.tar.gz</code> and unpack into <code>/opt/fluxshell-relay</code>.</li>
 <li><strong>Generate configuration:</strong> <code>node scripts/gen-secrets.mjs relay.example.com</code> creates <code>.env</code> (chmod 600) with a random admin password and <code>REGISTRATION_MODE=closed</code>. Never commit or publish secrets.</li>
 <li><strong>Start:</strong> <code>docker compose up -d --build</code>. Services: Relay (internal network only) and Caddy with automatic HTTPS on ports 80/443 for <code>RELAY_DOMAIN</code>.</li>
-<li><strong>Verify:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.0"}</code>. Admin UI: <code>https://relay.example.com/admin/</code>.</li>
+<li><strong>Verify:</strong> <code>curl -fsS https://relay.example.com/healthz</code> → <code>{"status":"ok","db":"ok","version":"1.0.1"}</code>. Admin UI: <code>https://relay.example.com/admin/</code>.</li>
 <li><strong>Change the admin password</strong> after first sign-in (API <code>/api/v1/me/password</code>), create users or invites in the admin UI. Open registration stays disabled.</li>
 <li><strong>Reverse proxy / custom port:</strong> Relay can be published through an existing Nginx on a separate HTTPS port without taking 80/443 with a second proxy. The proxy must overwrite <code>X-Forwarded-For</code> with <code>$remote_addr</code>; set <code>TRUST_PROXY=1</code> only behind a trusted proxy. Restrict <code>/admin/</code> and <code>/api/admin/</code> to localhost and use an SSH tunnel.</li>
 <li><strong>Backups:</strong> run <code>docker compose exec -T relay node scripts/backup.mjs /data /data/backups</code> (<code>VACUUM INTO</code>) from cron and keep encrypted off-site copies (mode 600). Container logs are rotated (json-file) and contain no secrets.</li>
 </ol>
-<div class="notice notice-info"><h3>Verified and not verified</h3><p>Verified: Node loopback tests, Java↔Node and C#↔Node protocol vectors, protocol-level public HTTPS/WSS (health, closed registration, sign-in, device registration, WSS auth → hello). <strong>Not verified:</strong> Docker Compose/Caddy/HTTPS runtime in the development environment (no Docker), a live Android session via Relay (no physical device), independent security audit.</p></div></div></section><section class="section "><div class="wrap"><p class="eyebrow">CLIENTS</p><h2>Connecting Android and Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>In Server connection choose <strong>Self-hosted</strong> (or AUTO) and enter the full HTTPS URL, including a non-standard port if needed: <code>https://relay.example.com:24443</code>. The URL is saved before sign-in/registration; an empty URL reports the clear error <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Channels & compatibility</h3><p>Android 0.1.0-alpha.4.5.4 (versionCode 29) and Desktop 0.1.0-alpha.8.4 support non-standard HTTPS ports. A Relay account is only needed for internet modes; LAN sync and LAN Remote work without Relay.</p></div></div></div></section>
+<div class="notice notice-info"><h3>Verified and not verified</h3><p>Verified: Node loopback tests, Java↔Node and C#↔Node protocol vectors, protocol-level public HTTPS/WSS (health, closed registration, sign-in, device registration, WSS auth → hello). <strong>Not verified:</strong> Docker Compose/Caddy/HTTPS runtime in the development environment (no Docker), a live Android session via Relay (no physical device), independent security audit.</p></div></div></section><section class="section "><div class="wrap"><p class="eyebrow">CLIENTS</p><h2>Connecting Android and Windows</h2><div class="grid grid-2"><div class="panel"><h3>Self-hosted Relay</h3><p>In Server connection choose <strong>Self-hosted</strong> (or AUTO) and enter the full HTTPS URL, including a non-standard port if needed: <code>https://relay.example.com:24443</code>. The URL is saved before sign-in/registration; an empty URL reports the clear error <code>relay_not_configured</code>.</p></div><div class="panel"><h3>Channels & compatibility</h3><p>Android 0.1.0-alpha.4.5.5 (versionCode 30) and Desktop 0.1.0-alpha.8.7 support non-standard HTTPS ports. A Relay account is only needed for internet modes; LAN sync and LAN Remote work without Relay.</p></div></div></div></section>
 </main>
 <footer class="site-footer"><div class="wrap footer-grid">
 <div><a class="brand" href="en.html"><span class="logo">&gt;_</span> FluxShell</a><p>FluxShell — terminal, SSH/SFTP and remote control for Android and Windows.</p><p class="note">Alpha · pre-release</p></div>
